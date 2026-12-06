@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "탭을 캡처하지 않고 페이지 볼륨을 최대 600%까지 높입니다. 전체 화면과 창 전환이 평소처럼 작동합니다."
+  },
+  "cmdUp": {
+    "message": "볼륨 높이기"
+  },
+  "cmdDown": {
+    "message": "볼륨 낮추기"
+  },
+  "cmdReset": {
+    "message": "볼륨을 100%로 재설정"
+  },
+  "siteToggle": {
+    "message": "이 사이트에서 사용"
+  },
+  "stSystem": {
+    "message": "브라우저 시스템 페이지입니다. 여기서는 확장 프로그램이 작동하지 않습니다."
+  },
+  "stStore": {
+    "message": "확장 프로그램 스토어입니다. 브라우저가 여기서 확장 프로그램을 허용하지 않습니다."
+  },
+  "stFile": {
+    "message": "로컬 파일은 지원되지 않습니다."
+  },
+  "stUnsupported": {
+    "message": "이 페이지는 지원되지 않습니다."
+  },
+  "stNoPermission": {
+    "message": "이 사이트에 대한 액세스 권한이 없습니다. 브라우저의 확장 프로그램 설정에서 액세스를 허용하세요."
+  },
+  "stUnavailable": {
+    "message": "페이지에 연결할 수 없습니다. 페이지를 새로고침하세요."
+  },
+  "reset": {
+    "message": "재설정"
+  },
+  "volume": {
+    "message": "볼륨"
+  },
+  "presets": {
+    "message": "볼륨 프리셋"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "mode": {
+    "message": "모드"
+  },
+  "modeAll": {
+    "message": "모든 사이트에서"
+  },
+  "modeSelected": {
+    "message": "선택한 사이트에서만"
+  },
+  "remember": {
+    "message": "볼륨 기억"
+  },
+  "limiter": {
+    "message": "리미터"
+  },
+  "osd": {
+    "message": "볼륨 표시기"
+  },
+  "language": {
+    "message": "언어"
+  },
+  "shortcuts": {
+    "message": "단축키"
+  },
+  "notAssigned": {
+    "message": "지정되지 않음"
+  },
+  "editShortcuts": {
+    "message": "단축키 변경"
+  },
+  "warnGesture": {
+    "message": "페이지를 클릭하세요. 브라우저는 사용자 동작 후에만 오디오 처리를 허용합니다."
+  },
+  "warnCors": {
+    "message": "일부 오디오가 CORS 허용 없이 다른 서버에서 로드되어 볼륨을 변경할 수 없습니다."
+  },
+  "warnTaken": {
+    "message": "일부 오디오는 사이트가 이미 자체적으로 처리하고 있어 볼륨을 변경할 수 없습니다."
+  },
+  "stStale": {
+    "message": "이 탭은 확장 프로그램이 업데이트되기 전에 열렸습니다. 변경 사항을 적용하려면 새로고침하세요."
+  },
+  "reloadPage": {
+    "message": "페이지 새로고침"
+  }
+}

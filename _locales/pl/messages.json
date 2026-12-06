@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Zwiększa głośność strony do 600% bez przechwytywania karty. Pełny ekran i przełączanie okien działają normalnie."
+  },
+  "cmdUp": {
+    "message": "Głośniej"
+  },
+  "cmdDown": {
+    "message": "Ciszej"
+  },
+  "cmdReset": {
+    "message": "Przywróć głośność 100%"
+  },
+  "siteToggle": {
+    "message": "Działa na tej stronie"
+  },
+  "stSystem": {
+    "message": "Strona systemowa przeglądarki. Rozszerzenia tu nie działają."
+  },
+  "stStore": {
+    "message": "Sklep z rozszerzeniami. Przeglądarka nie pozwala tu na działanie rozszerzeń."
+  },
+  "stFile": {
+    "message": "Pliki lokalne nie są obsługiwane."
+  },
+  "stUnsupported": {
+    "message": "Ta strona nie jest obsługiwana."
+  },
+  "stNoPermission": {
+    "message": "Brak dostępu do tej witryny. Zezwól na dostęp w ustawieniach rozszerzenia w przeglądarce."
+  },
+  "stUnavailable": {
+    "message": "Nie udało się połączyć ze stroną. Odśwież ją."
+  },
+  "reset": {
+    "message": "Resetuj"
+  },
+  "volume": {
+    "message": "Głośność"
+  },
+  "presets": {
+    "message": "Gotowe poziomy głośności"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "mode": {
+    "message": "Tryb"
+  },
+  "modeAll": {
+    "message": "Na wszystkich stronach"
+  },
+  "modeSelected": {
+    "message": "Tylko na wybranych stronach"
+  },
+  "remember": {
+    "message": "Zapamiętaj głośność"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Wskaźnik głośności"
+  },
+  "language": {
+    "message": "Język"
+  },
+  "shortcuts": {
+    "message": "Skróty klawiszowe"
+  },
+  "notAssigned": {
+    "message": "Nieprzypisany"
+  },
+  "editShortcuts": {
+    "message": "Zmień skróty"
+  },
+  "warnGesture": {
+    "message": "Kliknij stronę. Przeglądarka zezwala na przetwarzanie dźwięku dopiero po działaniu użytkownika."
+  },
+  "warnCors": {
+    "message": "Część dźwięku pochodzi z innego serwera bez zgody CORS, więc nie można zmienić jej głośności."
+  },
+  "warnTaken": {
+    "message": "Część dźwięku jest już przetwarzana przez samą stronę, więc nie można zmienić jej głośności."
+  },
+  "stStale": {
+    "message": "Ta karta była otwarta przed aktualizacją rozszerzenia. Odśwież ją, aby zastosować zmiany."
+  },
+  "reloadPage": {
+    "message": "Odśwież stronę"
+  }
+}

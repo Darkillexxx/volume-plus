@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Sekmeyi yakalamadan sayfa sesini %600'e kadar yükseltir. Tam ekran ve pencere geçişi her zamanki gibi çalışır."
+  },
+  "cmdUp": {
+    "message": "Sesi artır"
+  },
+  "cmdDown": {
+    "message": "Sesi azalt"
+  },
+  "cmdReset": {
+    "message": "Sesi %100'e sıfırla"
+  },
+  "siteToggle": {
+    "message": "Bu sitede etkin"
+  },
+  "stSystem": {
+    "message": "Tarayıcı sistem sayfası. Uzantılar burada çalışmaz."
+  },
+  "stStore": {
+    "message": "Uzantı mağazası. Tarayıcı burada uzantılara izin vermez."
+  },
+  "stFile": {
+    "message": "Yerel dosyalar desteklenmez."
+  },
+  "stUnsupported": {
+    "message": "Bu sayfa desteklenmiyor."
+  },
+  "stNoPermission": {
+    "message": "Bu siteye erişim yok. Tarayıcının uzantı ayarlarından erişime izin verin."
+  },
+  "stUnavailable": {
+    "message": "Sayfaya bağlanılamadı. Sayfayı yeniden yükleyin."
+  },
+  "reset": {
+    "message": "Sıfırla"
+  },
+  "volume": {
+    "message": "Ses düzeyi"
+  },
+  "presets": {
+    "message": "Hazır ses düzeyleri"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "mode": {
+    "message": "Mod"
+  },
+  "modeAll": {
+    "message": "Tüm sitelerde"
+  },
+  "modeSelected": {
+    "message": "Yalnızca seçili sitelerde"
+  },
+  "remember": {
+    "message": "Ses düzeyini hatırla"
+  },
+  "limiter": {
+    "message": "Sınırlayıcı"
+  },
+  "osd": {
+    "message": "Ses düzeyi göstergesi"
+  },
+  "language": {
+    "message": "Dil"
+  },
+  "shortcuts": {
+    "message": "Klavye kısayolları"
+  },
+  "notAssigned": {
+    "message": "Atanmadı"
+  },
+  "editShortcuts": {
+    "message": "Kısayolları değiştir"
+  },
+  "warnGesture": {
+    "message": "Sayfaya tıklayın. Tarayıcı ses işlemeye yalnızca bir kullanıcı eyleminden sonra izin verir."
+  },
+  "warnCors": {
+    "message": "Sesin bir kısmı CORS izni olmayan başka bir sunucudan geliyor, bu yüzden düzeyi değiştirilemez."
+  },
+  "warnTaken": {
+    "message": "Sesin bir kısmı zaten sitenin kendisi tarafından işleniyor, bu yüzden düzeyi değiştirilemez."
+  },
+  "stStale": {
+    "message": "Bu sekme uzantı güncellenmeden önce açılmıştı. Değişikliklerin uygulanması için sayfayı yeniden yükleyin."
+  },
+  "reloadPage": {
+    "message": "Sayfayı yeniden yükle"
+  }
+}

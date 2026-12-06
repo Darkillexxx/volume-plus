@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Verstärkt die Lautstärke einer Seite auf bis zu 600 %, ohne den Tab aufzuzeichnen. Vollbild und Fensterwechsel funktionieren wie gewohnt."
+  },
+  "cmdUp": {
+    "message": "Lauter"
+  },
+  "cmdDown": {
+    "message": "Leiser"
+  },
+  "cmdReset": {
+    "message": "Lautstärke auf 100 % zurücksetzen"
+  },
+  "siteToggle": {
+    "message": "Auf dieser Website aktiv"
+  },
+  "stSystem": {
+    "message": "Systemseite des Browsers. Erweiterungen funktionieren hier nicht."
+  },
+  "stStore": {
+    "message": "Erweiterungs-Store. Der Browser erlaubt hier keine Erweiterungen."
+  },
+  "stFile": {
+    "message": "Lokale Dateien werden nicht unterstützt."
+  },
+  "stUnsupported": {
+    "message": "Diese Seite wird nicht unterstützt."
+  },
+  "stNoPermission": {
+    "message": "Kein Zugriff auf diese Website. Erlaube den Zugriff in den Erweiterungseinstellungen des Browsers."
+  },
+  "stUnavailable": {
+    "message": "Verbindung zur Seite fehlgeschlagen. Lade sie neu."
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "volume": {
+    "message": "Lautstärke"
+  },
+  "presets": {
+    "message": "Lautstärke-Voreinstellungen"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "mode": {
+    "message": "Modus"
+  },
+  "modeAll": {
+    "message": "Auf allen Websites"
+  },
+  "modeSelected": {
+    "message": "Nur auf ausgewählten Websites"
+  },
+  "remember": {
+    "message": "Lautstärke merken"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Lautstärkeanzeige"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "shortcuts": {
+    "message": "Tastenkürzel"
+  },
+  "notAssigned": {
+    "message": "Nicht zugewiesen"
+  },
+  "editShortcuts": {
+    "message": "Tastenkürzel ändern"
+  },
+  "warnGesture": {
+    "message": "Klicke auf die Seite. Der Browser erlaubt die Audiobearbeitung erst nach einer Nutzeraktion."
+  },
+  "warnCors": {
+    "message": "Ein Teil des Tons kommt von einem anderen Server ohne CORS-Freigabe, daher lässt sich seine Lautstärke nicht ändern."
+  },
+  "warnTaken": {
+    "message": "Ein Teil des Tons wird bereits von der Website selbst verarbeitet, daher lässt sich seine Lautstärke nicht ändern."
+  },
+  "stStale": {
+    "message": "Dieser Tab war schon vor dem Update der Erweiterung geöffnet. Lade ihn neu, damit die Änderungen wirken."
+  },
+  "reloadPage": {
+    "message": "Seite neu laden"
+  }
+}

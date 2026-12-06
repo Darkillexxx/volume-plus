@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Aumenta il volume di una pagina fino al 600% senza acquisire la scheda. Schermo intero e cambio finestra funzionano normalmente."
+  },
+  "cmdUp": {
+    "message": "Alza il volume"
+  },
+  "cmdDown": {
+    "message": "Abbassa il volume"
+  },
+  "cmdReset": {
+    "message": "Ripristina il volume al 100%"
+  },
+  "siteToggle": {
+    "message": "Attivo su questo sito"
+  },
+  "stSystem": {
+    "message": "Pagina di sistema del browser. Le estensioni non funzionano qui."
+  },
+  "stStore": {
+    "message": "Store delle estensioni. Il browser non consente estensioni qui."
+  },
+  "stFile": {
+    "message": "I file locali non sono supportati."
+  },
+  "stUnsupported": {
+    "message": "Questa pagina non è supportata."
+  },
+  "stNoPermission": {
+    "message": "Nessun accesso a questo sito. Consenti l'accesso nelle impostazioni dell'estensione del browser."
+  },
+  "stUnavailable": {
+    "message": "Impossibile connettersi alla pagina. Ricaricala."
+  },
+  "reset": {
+    "message": "Ripristina"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "presets": {
+    "message": "Volumi predefiniti"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "mode": {
+    "message": "Modalità"
+  },
+  "modeAll": {
+    "message": "Su tutti i siti"
+  },
+  "modeSelected": {
+    "message": "Solo sui siti selezionati"
+  },
+  "remember": {
+    "message": "Ricorda il volume"
+  },
+  "limiter": {
+    "message": "Limitatore"
+  },
+  "osd": {
+    "message": "Indicatore del volume"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "shortcuts": {
+    "message": "Scorciatoie da tastiera"
+  },
+  "notAssigned": {
+    "message": "Non assegnata"
+  },
+  "editShortcuts": {
+    "message": "Modifica scorciatoie"
+  },
+  "warnGesture": {
+    "message": "Fai clic sulla pagina. Il browser consente l'elaborazione audio solo dopo un'azione dell'utente."
+  },
+  "warnCors": {
+    "message": "Parte dell'audio proviene da un altro server senza autorizzazione CORS, quindi il suo volume non può essere modificato."
+  },
+  "warnTaken": {
+    "message": "Parte dell'audio è già elaborata dal sito stesso, quindi il suo volume non può essere modificato."
+  },
+  "stStale": {
+    "message": "Questa scheda era aperta prima dell'aggiornamento dell'estensione. Ricaricala per applicare le modifiche."
+  },
+  "reloadPage": {
+    "message": "Ricarica pagina"
+  }
+}

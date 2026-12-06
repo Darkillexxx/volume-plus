@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Versterkt het volume van een pagina tot 600% zonder het tabblad op te nemen. Volledig scherm en wisselen tussen vensters werken gewoon."
+  },
+  "cmdUp": {
+    "message": "Harder"
+  },
+  "cmdDown": {
+    "message": "Zachter"
+  },
+  "cmdReset": {
+    "message": "Volume terugzetten naar 100%"
+  },
+  "siteToggle": {
+    "message": "Actief op deze site"
+  },
+  "stSystem": {
+    "message": "Systeempagina van de browser. Extensies werken hier niet."
+  },
+  "stStore": {
+    "message": "Extensiewinkel. De browser staat hier geen extensies toe."
+  },
+  "stFile": {
+    "message": "Lokale bestanden worden niet ondersteund."
+  },
+  "stUnsupported": {
+    "message": "Deze pagina wordt niet ondersteund."
+  },
+  "stNoPermission": {
+    "message": "Geen toegang tot deze site. Sta toegang toe in de extensie-instellingen van de browser."
+  },
+  "stUnavailable": {
+    "message": "Kan geen verbinding maken met de pagina. Laad deze opnieuw."
+  },
+  "reset": {
+    "message": "Herstellen"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "presets": {
+    "message": "Vaste volumes"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "mode": {
+    "message": "Modus"
+  },
+  "modeAll": {
+    "message": "Op alle sites"
+  },
+  "modeSelected": {
+    "message": "Alleen op gekozen sites"
+  },
+  "remember": {
+    "message": "Volume onthouden"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Volume-indicator"
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "shortcuts": {
+    "message": "Sneltoetsen"
+  },
+  "notAssigned": {
+    "message": "Niet toegewezen"
+  },
+  "editShortcuts": {
+    "message": "Sneltoetsen wijzigen"
+  },
+  "warnGesture": {
+    "message": "Klik op de pagina. De browser staat audioverwerking pas toe na een actie van de gebruiker."
+  },
+  "warnCors": {
+    "message": "Een deel van het geluid komt van een andere server zonder CORS-toestemming, dus het volume ervan kan niet worden gewijzigd."
+  },
+  "warnTaken": {
+    "message": "Een deel van het geluid wordt al door de site zelf verwerkt, dus het volume ervan kan niet worden gewijzigd."
+  },
+  "stStale": {
+    "message": "Dit tabblad was al open vóór de update van de extensie. Laad het opnieuw om de wijzigingen toe te passen."
+  },
+  "reloadPage": {
+    "message": "Pagina opnieuw laden"
+  }
+}

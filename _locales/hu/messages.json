@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Akár 600%-ra növeli az oldal hangerejét a lap rögzítése nélkül. A teljes képernyő és az ablakváltás a megszokott módon működik."
+  },
+  "cmdUp": {
+    "message": "Hangosabb"
+  },
+  "cmdDown": {
+    "message": "Halkabb"
+  },
+  "cmdReset": {
+    "message": "Hangerő visszaállítása 100%-ra"
+  },
+  "siteToggle": {
+    "message": "Aktív ezen az oldalon"
+  },
+  "stSystem": {
+    "message": "A böngésző rendszeroldala. Itt a bővítmények nem működnek."
+  },
+  "stStore": {
+    "message": "Bővítménybolt. A böngésző itt nem engedélyezi a bővítményeket."
+  },
+  "stFile": {
+    "message": "A helyi fájlok nem támogatottak."
+  },
+  "stUnsupported": {
+    "message": "Ez az oldal nem támogatott."
+  },
+  "stNoPermission": {
+    "message": "Nincs hozzáférés az oldalhoz. Engedélyezze a hozzáférést a böngésző bővítménybeállításaiban."
+  },
+  "stUnavailable": {
+    "message": "Nem sikerült csatlakozni az oldalhoz. Töltse be újra."
+  },
+  "reset": {
+    "message": "Visszaállítás"
+  },
+  "volume": {
+    "message": "Hangerő"
+  },
+  "presets": {
+    "message": "Előre beállított hangerők"
+  },
+  "settings": {
+    "message": "Beállítások"
+  },
+  "mode": {
+    "message": "Mód"
+  },
+  "modeAll": {
+    "message": "Minden oldalon"
+  },
+  "modeSelected": {
+    "message": "Csak a kiválasztott oldalakon"
+  },
+  "remember": {
+    "message": "Hangerő megjegyzése"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Hangerőjelző"
+  },
+  "language": {
+    "message": "Nyelv"
+  },
+  "shortcuts": {
+    "message": "Billentyűparancsok"
+  },
+  "notAssigned": {
+    "message": "Nincs hozzárendelve"
+  },
+  "editShortcuts": {
+    "message": "Billentyűparancsok módosítása"
+  },
+  "warnGesture": {
+    "message": "Kattintson az oldalra. A böngésző csak felhasználói művelet után engedi a hangfeldolgozást."
+  },
+  "warnCors": {
+    "message": "A hang egy része másik szerverről érkezik CORS-engedély nélkül, ezért a hangereje nem módosítható."
+  },
+  "warnTaken": {
+    "message": "A hang egy részét már maga az oldal dolgozza fel, ezért a hangereje nem módosítható."
+  },
+  "stStale": {
+    "message": "Ez a lap a bővítmény frissítése előtt nyílt meg. Töltse be újra a változások érvényesítéséhez."
+  },
+  "reloadPage": {
+    "message": "Oldal újratöltése"
+  }
+}

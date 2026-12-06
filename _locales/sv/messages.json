@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Höjer volymen på en sida upp till 600 % utan att fånga fliken. Helskärm och fönsterbyten fungerar som vanligt."
+  },
+  "cmdUp": {
+    "message": "Högre"
+  },
+  "cmdDown": {
+    "message": "Lägre"
+  },
+  "cmdReset": {
+    "message": "Återställ volymen till 100 %"
+  },
+  "siteToggle": {
+    "message": "Aktiv på den här webbplatsen"
+  },
+  "stSystem": {
+    "message": "Webbläsarens systemsida. Tillägg fungerar inte här."
+  },
+  "stStore": {
+    "message": "Tilläggsbutik. Webbläsaren tillåter inte tillägg här."
+  },
+  "stFile": {
+    "message": "Lokala filer stöds inte."
+  },
+  "stUnsupported": {
+    "message": "Den här sidan stöds inte."
+  },
+  "stNoPermission": {
+    "message": "Ingen åtkomst till webbplatsen. Tillåt åtkomst i webbläsarens tilläggsinställningar."
+  },
+  "stUnavailable": {
+    "message": "Det gick inte att ansluta till sidan. Läs in den igen."
+  },
+  "reset": {
+    "message": "Återställ"
+  },
+  "volume": {
+    "message": "Volym"
+  },
+  "presets": {
+    "message": "Förinställda volymer"
+  },
+  "settings": {
+    "message": "Inställningar"
+  },
+  "mode": {
+    "message": "Läge"
+  },
+  "modeAll": {
+    "message": "På alla webbplatser"
+  },
+  "modeSelected": {
+    "message": "Bara på valda webbplatser"
+  },
+  "remember": {
+    "message": "Kom ihåg volymen"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Volymindikator"
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "shortcuts": {
+    "message": "Kortkommandon"
+  },
+  "notAssigned": {
+    "message": "Inte tilldelat"
+  },
+  "editShortcuts": {
+    "message": "Ändra kortkommandon"
+  },
+  "warnGesture": {
+    "message": "Klicka på sidan. Webbläsaren tillåter ljudbehandling först efter en användaråtgärd."
+  },
+  "warnCors": {
+    "message": "En del av ljudet kommer från en annan server utan CORS-tillstånd, så dess volym kan inte ändras."
+  },
+  "warnTaken": {
+    "message": "En del av ljudet bearbetas redan av webbplatsen själv, så dess volym kan inte ändras."
+  },
+  "stStale": {
+    "message": "Fliken öppnades innan tillägget uppdaterades. Läs in den igen för att tillämpa ändringarna."
+  },
+  "reloadPage": {
+    "message": "Läs in sidan igen"
+  }
+}

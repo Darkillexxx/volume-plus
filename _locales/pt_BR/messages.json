@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Aumenta o volume de uma página até 600% sem capturar a guia. Tela cheia e troca de janelas funcionam normalmente."
+  },
+  "cmdUp": {
+    "message": "Aumentar volume"
+  },
+  "cmdDown": {
+    "message": "Diminuir volume"
+  },
+  "cmdReset": {
+    "message": "Redefinir volume para 100%"
+  },
+  "siteToggle": {
+    "message": "Ativo neste site"
+  },
+  "stSystem": {
+    "message": "Página do sistema do navegador. Extensões não funcionam aqui."
+  },
+  "stStore": {
+    "message": "Loja de extensões. O navegador não permite extensões aqui."
+  },
+  "stFile": {
+    "message": "Arquivos locais não são compatíveis."
+  },
+  "stUnsupported": {
+    "message": "Esta página não é compatível."
+  },
+  "stNoPermission": {
+    "message": "Sem acesso a este site. Permita o acesso nas configurações da extensão no navegador."
+  },
+  "stUnavailable": {
+    "message": "Não foi possível conectar à página. Recarregue-a."
+  },
+  "reset": {
+    "message": "Redefinir"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "presets": {
+    "message": "Volumes predefinidos"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "mode": {
+    "message": "Modo"
+  },
+  "modeAll": {
+    "message": "Em todos os sites"
+  },
+  "modeSelected": {
+    "message": "Somente em sites selecionados"
+  },
+  "remember": {
+    "message": "Lembrar volume"
+  },
+  "limiter": {
+    "message": "Limitador"
+  },
+  "osd": {
+    "message": "Indicador de volume"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "shortcuts": {
+    "message": "Atalhos de teclado"
+  },
+  "notAssigned": {
+    "message": "Não atribuído"
+  },
+  "editShortcuts": {
+    "message": "Alterar atalhos"
+  },
+  "warnGesture": {
+    "message": "Clique na página. O navegador só permite processar o áudio após uma ação do usuário."
+  },
+  "warnCors": {
+    "message": "Parte do áudio vem de outro servidor sem permissão CORS, por isso o volume dela não pode ser alterado."
+  },
+  "warnTaken": {
+    "message": "Parte do áudio já é processada pelo próprio site, por isso o volume dela não pode ser alterado."
+  },
+  "stStale": {
+    "message": "Esta guia estava aberta antes da atualização da extensão. Recarregue-a para aplicar as alterações."
+  },
+  "reloadPage": {
+    "message": "Recarregar página"
+  }
+}

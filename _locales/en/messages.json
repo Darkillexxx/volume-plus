@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Boosts page volume up to 600% without capturing the tab. Fullscreen and window switching work as usual."
+  },
+  "cmdUp": {
+    "message": "Volume up"
+  },
+  "cmdDown": {
+    "message": "Volume down"
+  },
+  "cmdReset": {
+    "message": "Reset volume to 100%"
+  },
+  "siteToggle": {
+    "message": "Enabled on this site"
+  },
+  "stSystem": {
+    "message": "Browser system page. Extensions can't run here."
+  },
+  "stStore": {
+    "message": "Extension store page. The browser doesn't allow extensions here."
+  },
+  "stFile": {
+    "message": "Local files aren't supported."
+  },
+  "stUnsupported": {
+    "message": "This page isn't supported."
+  },
+  "stNoPermission": {
+    "message": "No access to this site. Allow site access in the browser's extension settings."
+  },
+  "stUnavailable": {
+    "message": "Couldn't connect to the page. Reload it."
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "presets": {
+    "message": "Volume presets"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "mode": {
+    "message": "Mode"
+  },
+  "modeAll": {
+    "message": "On all sites"
+  },
+  "modeSelected": {
+    "message": "Only on selected sites"
+  },
+  "remember": {
+    "message": "Remember volume"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Volume indicator"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "shortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "notAssigned": {
+    "message": "Not assigned"
+  },
+  "editShortcuts": {
+    "message": "Change shortcuts"
+  },
+  "warnGesture": {
+    "message": "Click the page. The browser allows audio processing only after a user action."
+  },
+  "warnCors": {
+    "message": "Some audio comes from another server without CORS permission, so its volume can't be changed."
+  },
+  "warnTaken": {
+    "message": "Some audio is already processed by the site itself, so its volume can't be changed."
+  },
+  "stStale": {
+    "message": "This tab was open before the extension was updated. Reload it to apply the changes."
+  },
+  "reloadPage": {
+    "message": "Reload page"
+  }
+}

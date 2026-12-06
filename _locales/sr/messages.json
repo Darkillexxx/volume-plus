@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Pojačava jačinu zvuka stranice do 600% bez snimanja kartice. Ceo ekran i prebacivanje prozora rade kao i obično."
+  },
+  "cmdUp": {
+    "message": "Glasnije"
+  },
+  "cmdDown": {
+    "message": "Tiše"
+  },
+  "cmdReset": {
+    "message": "Vrati jačinu zvuka na 100%"
+  },
+  "siteToggle": {
+    "message": "Radi na ovom sajtu"
+  },
+  "stSystem": {
+    "message": "Sistemska stranica pregledača. Ovde dodaci ne rade."
+  },
+  "stStore": {
+    "message": "Prodavnica dodataka. Pregledač ovde ne dozvoljava dodatke."
+  },
+  "stFile": {
+    "message": "Lokalne datoteke nisu podržane."
+  },
+  "stUnsupported": {
+    "message": "Ova stranica nije podržana."
+  },
+  "stNoPermission": {
+    "message": "Nema pristupa sajtu. Dozvolite pristup u podešavanjima dodatka u pregledaču."
+  },
+  "stUnavailable": {
+    "message": "Povezivanje sa stranicom nije uspelo. Ponovo je učitajte."
+  },
+  "reset": {
+    "message": "Vrati"
+  },
+  "volume": {
+    "message": "Jačina zvuka"
+  },
+  "presets": {
+    "message": "Unapred podešene jačine"
+  },
+  "settings": {
+    "message": "Podešavanja"
+  },
+  "mode": {
+    "message": "Režim"
+  },
+  "modeAll": {
+    "message": "Na svim sajtovima"
+  },
+  "modeSelected": {
+    "message": "Samo na izabranim sajtovima"
+  },
+  "remember": {
+    "message": "Zapamti jačinu zvuka"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Indikator jačine zvuka"
+  },
+  "language": {
+    "message": "Jezik"
+  },
+  "shortcuts": {
+    "message": "Prečice na tastaturi"
+  },
+  "notAssigned": {
+    "message": "Nije dodeljeno"
+  },
+  "editShortcuts": {
+    "message": "Promeni prečice"
+  },
+  "warnGesture": {
+    "message": "Kliknite na stranicu. Pregledač dozvoljava obradu zvuka tek posle radnje korisnika."
+  },
+  "warnCors": {
+    "message": "Deo zvuka dolazi sa drugog servera bez CORS dozvole, pa mu se jačina ne može promeniti."
+  },
+  "warnTaken": {
+    "message": "Deo zvuka već obrađuje sam sajt, pa mu se jačina ne može promeniti."
+  },
+  "stStale": {
+    "message": "Ova kartica je otvorena pre ažuriranja dodatka. Ponovo je učitajte da bi se promene primenile."
+  },
+  "reloadPage": {
+    "message": "Ponovo učitaj stranicu"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Crește volumul unei pagini până la 600% fără a captura fila. Ecranul complet și comutarea ferestrelor funcționează normal."
+  },
+  "cmdUp": {
+    "message": "Mai tare"
+  },
+  "cmdDown": {
+    "message": "Mai încet"
+  },
+  "cmdReset": {
+    "message": "Resetează volumul la 100%"
+  },
+  "siteToggle": {
+    "message": "Activ pe acest site"
+  },
+  "stSystem": {
+    "message": "Pagină de sistem a browserului. Extensiile nu funcționează aici."
+  },
+  "stStore": {
+    "message": "Magazin de extensii. Browserul nu permite extensii aici."
+  },
+  "stFile": {
+    "message": "Fișierele locale nu sunt acceptate."
+  },
+  "stUnsupported": {
+    "message": "Această pagină nu este acceptată."
+  },
+  "stNoPermission": {
+    "message": "Nu există acces la acest site. Permite accesul din setările extensiei în browser."
+  },
+  "stUnavailable": {
+    "message": "Nu s-a putut face conexiunea cu pagina. Reîncarc-o."
+  },
+  "reset": {
+    "message": "Resetează"
+  },
+  "volume": {
+    "message": "Volum"
+  },
+  "presets": {
+    "message": "Volume presetate"
+  },
+  "settings": {
+    "message": "Setări"
+  },
+  "mode": {
+    "message": "Mod"
+  },
+  "modeAll": {
+    "message": "Pe toate site-urile"
+  },
+  "modeSelected": {
+    "message": "Doar pe site-urile selectate"
+  },
+  "remember": {
+    "message": "Reține volumul"
+  },
+  "limiter": {
+    "message": "Limitator"
+  },
+  "osd": {
+    "message": "Indicator de volum"
+  },
+  "language": {
+    "message": "Limbă"
+  },
+  "shortcuts": {
+    "message": "Comenzi rapide"
+  },
+  "notAssigned": {
+    "message": "Neatribuită"
+  },
+  "editShortcuts": {
+    "message": "Modifică comenzile rapide"
+  },
+  "warnGesture": {
+    "message": "Dă clic pe pagină. Browserul permite procesarea sunetului doar după o acțiune a utilizatorului."
+  },
+  "warnCors": {
+    "message": "O parte din sunet vine de pe alt server fără permisiune CORS, așa că volumul ei nu poate fi modificat."
+  },
+  "warnTaken": {
+    "message": "O parte din sunet este deja procesată de site, așa că volumul ei nu poate fi modificat."
+  },
+  "stStale": {
+    "message": "Această filă era deschisă înainte de actualizarea extensiei. Reîncarc-o pentru a aplica modificările."
+  },
+  "reloadPage": {
+    "message": "Reîncarcă pagina"
+  }
+}

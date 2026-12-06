@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Volume Plus</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body class="loading">
+  <section class="site">
+    <bdi id="host" class="host" hidden></bdi>
+    <label class="row">
+      <span data-i18n="siteToggle"></span>
+      <input id="site-toggle" class="switch" type="checkbox" role="switch">
+    </label>
+    <p id="status" class="status" role="status" hidden></p>
+    <div id="stale" class="stale" hidden>
+      <p data-i18n="stStale"></p>
+      <button id="reload" class="btn" type="button" data-i18n="reloadPage"></button>
+    </div>
+  </section>
+
+  <section id="volume" class="volume" role="group" data-i18n-aria="volume" hidden>
+    <div class="value-row">
+      <output id="value" class="value" for="slider" aria-live="polite"></output>
+      <button id="reset" class="btn" type="button" data-i18n="reset"></button>
+    </div>
+    <input id="slider" type="range" min="0" max="600" step="5" value="100" data-i18n-aria="volume">
+    <div id="presets" class="presets" role="group" data-i18n-aria="presets">
+      <button type="button" data-v="50"></button>
+      <button type="button" data-v="100"></button>
+      <button type="button" data-v="150"></button>
+      <button type="button" data-v="200"></button>
+      <button type="button" data-v="300"></button>
+      <button type="button" data-v="400"></button>
+      <button type="button" data-v="600"></button>
+    </div>
+    <div id="warn" class="warn" role="status" hidden></div>
+  </section>
+
+  <details id="settings" class="settings">
+    <summary data-i18n="settings"></summary>
+    <div class="settings-body">
+      <label class="field">
+        <span data-i18n="mode"></span>
+        <select id="mode">
+          <option value="all" data-i18n="modeAll"></option>
+          <option value="selected" data-i18n="modeSelected"></option>
+        </select>
+      </label>
+      <label class="row">
+        <span data-i18n="remember"></span>
+        <input id="remember" class="switch" type="checkbox" role="switch">
+      </label>
+      <label class="row">
+        <span data-i18n="limiter"></span>
+        <input id="limiter" class="switch" type="checkbox" role="switch">
+      </label>
+      <label class="row">
+        <span data-i18n="osd"></span>
+        <input id="osd" class="switch" type="checkbox" role="switch">
+      </label>
+      <div class="field">
+        <span id="lang-label" data-i18n="language"></span>
+        <!-- Custom list instead of <select>: the native dropdown does not align items to the interface side in RTL -->
+        <button id="lang-btn" class="picker" type="button" aria-haspopup="listbox" aria-expanded="false"
+                aria-controls="lang-list" aria-labelledby="lang-label lang-current">
+          <span id="lang-current"></span>
+        </button>
+        <ul id="lang-list" class="lang-list" role="listbox" tabindex="-1" aria-labelledby="lang-label" hidden></ul>
+      </div>
+      <div class="keys">
+        <h2 id="keys-title" data-i18n="shortcuts"></h2>
+        <dl id="keys" aria-labelledby="keys-title"></dl>
+        <button id="edit-keys" class="link" type="button" data-i18n="editShortcuts"></button>
+      </div>
+    </div>
+  </details>
+</body>
+</html>

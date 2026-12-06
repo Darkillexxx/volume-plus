@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Aumenta el volumen de una página hasta un 600 % sin capturar la pestaña. La pantalla completa y el cambio de ventanas funcionan con normalidad."
+  },
+  "cmdUp": {
+    "message": "Subir volumen"
+  },
+  "cmdDown": {
+    "message": "Bajar volumen"
+  },
+  "cmdReset": {
+    "message": "Restablecer el volumen al 100 %"
+  },
+  "siteToggle": {
+    "message": "Activo en este sitio"
+  },
+  "stSystem": {
+    "message": "Página del sistema del navegador. Las extensiones no funcionan aquí."
+  },
+  "stStore": {
+    "message": "Tienda de extensiones. El navegador no permite extensiones aquí."
+  },
+  "stFile": {
+    "message": "No se admiten archivos locales."
+  },
+  "stUnsupported": {
+    "message": "Esta página no es compatible."
+  },
+  "stNoPermission": {
+    "message": "Sin acceso a este sitio. Permite el acceso en la configuración de la extensión del navegador."
+  },
+  "stUnavailable": {
+    "message": "No se pudo conectar con la página. Recárgala."
+  },
+  "reset": {
+    "message": "Restablecer"
+  },
+  "volume": {
+    "message": "Volumen"
+  },
+  "presets": {
+    "message": "Volúmenes predefinidos"
+  },
+  "settings": {
+    "message": "Configuración"
+  },
+  "mode": {
+    "message": "Modo"
+  },
+  "modeAll": {
+    "message": "En todos los sitios"
+  },
+  "modeSelected": {
+    "message": "Solo en sitios seleccionados"
+  },
+  "remember": {
+    "message": "Recordar volumen"
+  },
+  "limiter": {
+    "message": "Limitador"
+  },
+  "osd": {
+    "message": "Indicador de volumen"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "shortcuts": {
+    "message": "Atajos de teclado"
+  },
+  "notAssigned": {
+    "message": "Sin asignar"
+  },
+  "editShortcuts": {
+    "message": "Cambiar atajos"
+  },
+  "warnGesture": {
+    "message": "Haz clic en la página. El navegador solo permite procesar el audio tras una acción del usuario."
+  },
+  "warnCors": {
+    "message": "Parte del audio proviene de otro servidor sin permiso CORS, por lo que no se puede cambiar su volumen."
+  },
+  "warnTaken": {
+    "message": "Parte del audio ya lo procesa el propio sitio, por lo que no se puede cambiar su volumen."
+  },
+  "stStale": {
+    "message": "Esta pestaña estaba abierta antes de actualizar la extensión. Recárgala para aplicar los cambios."
+  },
+  "reloadPage": {
+    "message": "Recargar página"
+  }
+}

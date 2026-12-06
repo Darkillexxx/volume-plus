@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "מגביר את עוצמת הקול של הדף עד 600% בלי ללכוד את הכרטיסייה. מסך מלא ומעבר בין חלונות פועלים כרגיל."
+  },
+  "cmdUp": {
+    "message": "הגברת עוצמה"
+  },
+  "cmdDown": {
+    "message": "הנמכת עוצמה"
+  },
+  "cmdReset": {
+    "message": "איפוס עוצמה ל-100%"
+  },
+  "siteToggle": {
+    "message": "פועל באתר הזה"
+  },
+  "stSystem": {
+    "message": "דף מערכת של הדפדפן. תוספים לא פועלים כאן."
+  },
+  "stStore": {
+    "message": "חנות תוספים. הדפדפן לא מאפשר תוספים כאן."
+  },
+  "stFile": {
+    "message": "קבצים מקומיים אינם נתמכים."
+  },
+  "stUnsupported": {
+    "message": "הדף הזה אינו נתמך."
+  },
+  "stNoPermission": {
+    "message": "אין גישה לאתר. אפשרו גישה בהגדרות התוסף בדפדפן."
+  },
+  "stUnavailable": {
+    "message": "לא ניתן להתחבר לדף. טענו אותו מחדש."
+  },
+  "reset": {
+    "message": "איפוס"
+  },
+  "volume": {
+    "message": "עוצמת קול"
+  },
+  "presets": {
+    "message": "עוצמות מוגדרות מראש"
+  },
+  "settings": {
+    "message": "הגדרות"
+  },
+  "mode": {
+    "message": "מצב"
+  },
+  "modeAll": {
+    "message": "בכל האתרים"
+  },
+  "modeSelected": {
+    "message": "רק באתרים נבחרים"
+  },
+  "remember": {
+    "message": "זכירת עוצמת הקול"
+  },
+  "limiter": {
+    "message": "מגביל"
+  },
+  "osd": {
+    "message": "מחוון עוצמת קול"
+  },
+  "language": {
+    "message": "שפה"
+  },
+  "shortcuts": {
+    "message": "קיצורי מקשים"
+  },
+  "notAssigned": {
+    "message": "לא הוקצה"
+  },
+  "editShortcuts": {
+    "message": "שינוי קיצורים"
+  },
+  "warnGesture": {
+    "message": "לחצו על הדף. הדפדפן מאפשר עיבוד שמע רק אחרי פעולה של המשתמש."
+  },
+  "warnCors": {
+    "message": "חלק מהשמע מגיע משרת אחר ללא הרשאת CORS, ולכן אי אפשר לשנות את עוצמתו."
+  },
+  "warnTaken": {
+    "message": "חלק מהשמע כבר מעובד על ידי האתר עצמו, ולכן אי אפשר לשנות את עוצמתו."
+  },
+  "stStale": {
+    "message": "הכרטיסייה נפתחה לפני עדכון התוסף. טענו אותה מחדש כדי שהשינויים ייכנסו לתוקף."
+  },
+  "reloadPage": {
+    "message": "טעינת הדף מחדש"
+  }
+}

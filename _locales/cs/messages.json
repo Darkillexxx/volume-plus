@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Volume Plus"
+  },
+  "extDescription": {
+    "message": "Zesílí hlasitost stránky až na 600 % bez zachytávání karty. Celá obrazovka a přepínání oken fungují jako obvykle."
+  },
+  "cmdUp": {
+    "message": "Hlasitěji"
+  },
+  "cmdDown": {
+    "message": "Tišeji"
+  },
+  "cmdReset": {
+    "message": "Obnovit hlasitost na 100 %"
+  },
+  "siteToggle": {
+    "message": "Funguje na tomto webu"
+  },
+  "stSystem": {
+    "message": "Systémová stránka prohlížeče. Rozšíření zde nefungují."
+  },
+  "stStore": {
+    "message": "Obchod s rozšířeními. Prohlížeč zde rozšíření nepovoluje."
+  },
+  "stFile": {
+    "message": "Místní soubory nejsou podporovány."
+  },
+  "stUnsupported": {
+    "message": "Tato stránka není podporována."
+  },
+  "stNoPermission": {
+    "message": "Žádný přístup k webu. Povolte přístup v nastavení rozšíření v prohlížeči."
+  },
+  "stUnavailable": {
+    "message": "Ke stránce se nepodařilo připojit. Načtěte ji znovu."
+  },
+  "reset": {
+    "message": "Obnovit"
+  },
+  "volume": {
+    "message": "Hlasitost"
+  },
+  "presets": {
+    "message": "Předvolby hlasitosti"
+  },
+  "settings": {
+    "message": "Nastavení"
+  },
+  "mode": {
+    "message": "Režim"
+  },
+  "modeAll": {
+    "message": "Na všech webech"
+  },
+  "modeSelected": {
+    "message": "Jen na vybraných webech"
+  },
+  "remember": {
+    "message": "Pamatovat hlasitost"
+  },
+  "limiter": {
+    "message": "Limiter"
+  },
+  "osd": {
+    "message": "Ukazatel hlasitosti"
+  },
+  "language": {
+    "message": "Jazyk"
+  },
+  "shortcuts": {
+    "message": "Klávesové zkratky"
+  },
+  "notAssigned": {
+    "message": "Nepřiřazeno"
+  },
+  "editShortcuts": {
+    "message": "Změnit zkratky"
+  },
+  "warnGesture": {
+    "message": "Klikněte na stránku. Prohlížeč povolí zpracování zvuku až po akci uživatele."
+  },
+  "warnCors": {
+    "message": "Část zvuku se načítá z jiného serveru bez povolení CORS, proto nelze změnit její hlasitost."
+  },
+  "warnTaken": {
+    "message": "Část zvuku už zpracovává samotný web, proto nelze změnit její hlasitost."
+  },
+  "stStale": {
+    "message": "Tato karta byla otevřena před aktualizací rozšíření. Načtěte ji znovu, aby se změny projevily."
+  },
+  "reloadPage": {
+    "message": "Načíst stránku znovu"
+  }
+}
