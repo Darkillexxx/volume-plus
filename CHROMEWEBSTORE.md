@@ -164,6 +164,7 @@ For an update: bump `version` in `manifest.json`, rebuild, upload in the item's 
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
+| 1.1.1 | 2026-12-06 | Audio starts only once the browser allows it, so Chrome no longer logs "The AudioContext was not allowed to start" on the Errors page. Frames without media no longer ask to click the page. | Draft |
 | 1.1.0 | 2026-12-06 | First store release: per-site switch and modes, 20 languages, limiter, indicator, shortcuts. | Draft |
 
 ## Review Notes

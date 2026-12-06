@@ -89,9 +89,9 @@
     // While elements are connected the context must keep running, even on a disabled site,
     // otherwise their audio would go silent.
     ctx.addEventListener('statechange', () => {
-      if (ctx.state !== 'running' && ctx.state !== 'closed' && hookedCount > 0) {
-        ctx.resume().catch(() => waitForGesture());
-      }
+      if (ctx.state === 'running' || ctx.state === 'closed' || hookedCount === 0) return;
+      if (audioAllowed()) ctx.resume().catch(() => {});
+      else waitForGesture();
     });
     wire();
   }
@@ -119,7 +119,23 @@
     wire();
   }
 
+  // Chrome reports every AudioContext created or resumed without permission to play
+  // ("The AudioContext was not allowed to start"), and the warning shows up on the extension's
+  // Errors page. So start audio only when the browser allows it: the user has interacted with
+  // this frame, or a media element here already plays with sound (the same autoplay rule).
+  function audioAllowed() {
+    const policy = navigator.getAutoplayPolicy?.('audiocontext');
+    if (policy) return policy === 'allowed';
+    if (navigator.userActivation?.hasBeenActive ?? true) return true;
+    for (const el of allMedia(document)) {
+      if (!el.paused && !el.muted && el.volume > 0) return true;
+    }
+    return false;
+  }
+
   async function ensureRunning() {
+    if (ctx?.state === 'running') return true;
+    if (!audioAllowed()) return false;
     if (!ctx) createGraph();
     if (ctx.state === 'running') return true;
     try {
@@ -131,11 +147,13 @@
   }
 
   // The browser blocks audio until the user interacts with the page. Wait for any click or key.
-  const gestureEvents = ['pointerdown', 'keydown', 'touchstart'];
+  // Not every event grants permission (touchstart does not), so keep waiting until one does.
+  const gestureEvents = ['pointerdown', 'pointerup', 'keydown', 'touchend'];
   let gestureWaiting = false;
   function onGesture() {
+    if (!audioAllowed()) return;
     stopGestureWait();
-    ctx?.resume().catch(() => {});
+    if (ctx && ctx.state !== 'running') ctx.resume().catch(() => {});
     if (boosting()) syncMedia();
   }
   function waitForGesture() {
@@ -210,6 +228,9 @@
     syncing = (async () => {
       try {
         if (!boosting()) return;
+        // A frame without media has nothing to boost: no audio context, no "click the page" hint.
+        // Media events bring us back here once an element appears.
+        if (!ctx && allMedia(document).next().done) return;
         const running = await ensureRunning();
         if (!boosting()) return; // while waiting, the site was disabled or the volume went back to 100%
         if (!running) {
