@@ -66,22 +66,19 @@ description already come in 20 languages from `_locales`.
 | Asset | Dimensions | Status | Filename |
 |-------|-----------|--------|----------|
 | Store Icon | 128×128 PNG (96 px artwork, 16 px padding) | ✅ Ready | `icons/icon-128.png`, drawn by `tools/make-icons.ps1` |
-| Screenshots 1–3 | 1280×800 | ✅ Ready | `store/en/screenshot-1…3.png`, `store/de/screenshot-1…3.png` |
-| Small Promo Tile | 440×280 | ✅ Ready | `store/en/promo-small.png` (German version in `store/de/`) |
-| Marquee Promo Tile | 1400×560 | ✅ Ready | `store/en/promo-marquee.png` (German version in `store/de/`) |
-
-Every image exists in English (`store/en`) and German (`store/de`). In the dashboard:
-
-- **Global screenshots** and the promo tiles: the English set. They are shown for every language without its own set.
-- **Localized screenshots**: switch the editing language to German (de) and upload the `store/de` screenshots.
+| Screenshot 1 | 1280×800 | ✅ Ready | `store/screenshot-1.png` |
+| Screenshot 2 | 1280×800 | ✅ Ready | `store/screenshot-2.png` |
+| Screenshot 3 | 1280×800 | ✅ Ready | `store/screenshot-3.png` |
+| Small Promo Tile | 440×280 | ✅ Ready | `store/promo-small.png` |
+| Marquee Promo Tile | 1400×560 | ✅ Ready | `store/promo-marquee.png` |
 
 ### Screenshot Notes
 
 1. Popup at 250% with the site switch on: the main volume controls.
 2. Popup with settings open: site mode, remember volume, limiter, indicator, shortcuts.
-3. Popup in two other interface languages side by side (Arabic and Russian in English, Arabic and English in German): 20 interface languages.
+3. The popup in English and German side by side: 20 interface languages.
 
-The background of every image carries faint language names in their own scripts, with the image's own language slightly brighter.
+All captions are in English. The background carries faint "English" and "Deutsch" text.
 
 Screenshots use the real popup with a neutral example site, so no third-party brand appears in them.
 
@@ -158,7 +155,7 @@ on the listing, so a separate address can be used.
 1. Register at https://chrome.google.com/webstore/devconsole (one-time $5 fee, paid by the account owner).
 2. Build the package: `node tools/package.mjs` creates `dist/volume-plus-<version>.zip`.
 3. In the dashboard: **New item**, upload the zip.
-4. **Store listing**: paste the description, pick the category, upload the icon, the English screenshots and promo tiles from `store/en/`, then the German screenshots from `store/de/` under the German editing language.
+4. **Store listing**: paste the description, pick the category, upload the icon, then the screenshots (as global screenshots) and promo tiles from `store/`.
 5. **Privacy**: single purpose, permission justifications, "no remote code", data form as above, privacy policy URL.
 6. **Distribution**: Public, all regions.
 7. **Submit for review**. Extensions with access to all sites are often reviewed for several days.

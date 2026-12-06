@@ -97,4 +97,4 @@ node tools/package.mjs
 
 builds `dist/volume-plus-<version>.zip` for upload. The listing text, permission justifications,
 privacy answers and publishing steps are in [CHROMEWEBSTORE.md](CHROMEWEBSTORE.md); screenshots and
-promo tiles are in `store/en` (English) and `store/de` (German). Privacy policy: [PRIVACY.md](PRIVACY.md).
+promo tiles are in `store/`. Privacy policy: [PRIVACY.md](PRIVACY.md).
