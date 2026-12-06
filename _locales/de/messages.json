@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Verstärkt die Lautstärke einer Seite auf bis zu 600 %, ohne den Tab aufzuzeichnen. Vollbild und Fensterwechsel funktionieren wie gewohnt."
+    "message": "Verstärkt die Lautstärke einer Seite auf bis zu 600 %, ohne den Tab aufzuzeichnen. Vollbild und Fensterwechsel bleiben normal."
   },
   "cmdUp": {
     "message": "Lauter"

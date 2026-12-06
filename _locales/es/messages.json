@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Aumenta el volumen de una página hasta un 600 % sin capturar la pestaña. La pantalla completa y el cambio de ventanas funcionan con normalidad."
+    "message": "Sube el volumen de una página hasta un 600 % sin capturar la pestaña. La pantalla completa y Alt+Tab funcionan con normalidad."
   },
   "cmdUp": {
     "message": "Subir volumen"

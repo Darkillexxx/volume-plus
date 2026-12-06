@@ -85,5 +85,16 @@ description and shortcut labels shown by the browser itself follow the browser l
 node tools/check-locales.mjs
 ```
 
-The script verifies that every locale has the same keys and valid substitutions, and that every string
-used by `manifest.json` and the popup exists.
+The script verifies that every locale has the same keys and valid substitutions, that every string
+used by `manifest.json` and the popup exists, and that the name and description fit the Chrome Web
+Store limits.
+
+## Chrome Web Store
+
+```
+node tools/package.mjs
+```
+
+builds `dist/volume-plus-<version>.zip` for upload. The listing text, permission justifications,
+privacy answers and publishing steps are in [CHROMEWEBSTORE.md](CHROMEWEBSTORE.md); screenshots and
+promo tiles are in `store/`. Privacy policy: [PRIVACY.md](PRIVACY.md).

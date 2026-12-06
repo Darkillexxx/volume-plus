@@ -1,5 +1,6 @@
 // Locale check: node tools/check-locales.mjs
 // - every locale has the same keys and no empty strings;
+// - extName and extDescription fit the Chrome Web Store limits;
 // - $NAME$ substitutions are declared in placeholders and match the English version;
 // - every __MSG_x__ in manifest.json and every key used by popup.html / popup.js exists;
 // - the _locales folders match the language list in popup.js.
@@ -32,6 +33,11 @@ for (const [code, dict] of Object.entries(dicts)) {
     for (const t of used) if (!ph.includes(t)) errors.push(`${code}.${key}: $${t}$ has no placeholder`);
     const refPh = Object.keys(ref[key]?.placeholders || {}).map((p) => p.toLowerCase()).sort();
     if (ph.join() !== refPh.join()) errors.push(`${code}.${key}: placeholders differ from en`);
+  }
+  // Chrome Web Store limits: name ≤ 75, description ≤ 132 characters.
+  for (const [key, max] of [['extName', 75], ['extDescription', 132]]) {
+    const len = [...(dict[key]?.message || '')].length;
+    if (len > max) errors.push(`${code}.${key}: ${len} characters, the store allows ${max}`);
   }
 }
 

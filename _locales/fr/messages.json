@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Augmente le volume d'une page jusqu'à 600 % sans capturer l'onglet. Le plein écran et le changement de fenêtre fonctionnent normalement."
+    "message": "Augmente le volume d’une page jusqu’à 600 % sans capturer l’onglet. Le plein écran et Alt+Tab fonctionnent normalement."
   },
   "cmdUp": {
     "message": "Plus fort"

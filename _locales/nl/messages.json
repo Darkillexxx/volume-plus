@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Versterkt het volume van een pagina tot 600% zonder het tabblad op te nemen. Volledig scherm en wisselen tussen vensters werken gewoon."
+    "message": "Versterkt het volume van een pagina tot 600% zonder het tabblad op te nemen. Volledig scherm en Alt+Tab werken gewoon."
   },
   "cmdUp": {
     "message": "Harder"
