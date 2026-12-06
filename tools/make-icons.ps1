@@ -1,6 +1,7 @@
 # Draws the extension icons: powershell -File tools/make-icons.ps1
-# A white speaker with an orange "+" on an indigo rounded square.
+# Five rising volume bars, green to red, on a dark navy rounded square.
 # 128 px follows the Chrome Web Store guideline: 96 px artwork inside 16 px of transparent padding.
+# 16 px has its own pixel-aligned layout (four bars) so the bars stay sharp in the toolbar.
 param([string]$OutDir = (Join-Path $PSScriptRoot '..\icons'))
 Add-Type -AssemblyName System.Drawing
 New-Item -ItemType Directory -Force $OutDir | Out-Null
@@ -8,8 +9,16 @@ New-Item -ItemType Directory -Force $OutDir | Out-Null
 # size -> transparent padding in px
 $sizes = @{ 16 = 0; 32 = 1; 48 = 2; 128 = 16 }
 
+$colors = @('#4cc38a', '#a3d64a', '#f5c542', '#f76b15', '#ef3e4a') | ForEach-Object { [System.Drawing.ColorTranslator]::FromHtml($_) }
+
+# Bars on a 96-unit grid: x, top; all are 10 wide and end at 78.
+$bars96 = @(@(15, 62), @(29, 52), @(43, 41), @(57, 29), @(71, 16))
+# Bars on the 16 px grid: x, top, color index; 2 px wide, end at 13.
+$bars16 = @(@(3, 10, 0), @(6, 8, 2), @(9, 5, 3), @(12, 2, 4))
+
 function New-RoundedRect([single]$x, [single]$y, [single]$w, [single]$h, [single]$r) {
   $p = New-Object System.Drawing.Drawing2D.GraphicsPath
+  if ($r -le 0) { $p.AddRectangle((New-Object System.Drawing.RectangleF $x, $y, $w, $h)); return $p }
   $d = 2 * $r
   $p.AddArc($x, $y, $d, $d, 180, 90)
   $p.AddArc($x + $w - $d, $y, $d, $d, 270, 90)
@@ -29,35 +38,27 @@ foreach ($size in ($sizes.Keys | Sort-Object)) {
   $g.SmoothingMode = 'AntiAlias'
   $g.Clear([System.Drawing.Color]::Transparent)
 
-  # background: indigo gradient
+  # background: dark navy gradient
   $bg = New-RoundedRect $pad $pad $A $A ($A * 0.23)
   $brush = New-Object System.Drawing.Drawing2D.LinearGradientBrush `
     (New-Object System.Drawing.PointF $pad, $pad), (New-Object System.Drawing.PointF ($pad + $A), ($pad + $A)), `
-    ([System.Drawing.Color]::FromArgb(255, 72, 92, 240)), ([System.Drawing.Color]::FromArgb(255, 38, 30, 110))
+    ([System.Drawing.ColorTranslator]::FromHtml('#2a2e5c')), ([System.Drawing.ColorTranslator]::FromHtml('#0e0f22'))
   $g.FillPath($brush, $bg)
 
-  # artwork on a 24-unit grid
-  $u = $A / 24.0
-  $X = { param($v) [single]($pad + $v * $u) }
-
-  # speaker
-  $speaker = New-Object System.Drawing.Drawing2D.GraphicsPath
-  $speaker.AddPolygon(@(
-      (New-Object System.Drawing.PointF (& $X 3.2), (& $X 9.3)),
-      (New-Object System.Drawing.PointF (& $X 6.6), (& $X 9.3)),
-      (New-Object System.Drawing.PointF (& $X 11.4), (& $X 5.0)),
-      (New-Object System.Drawing.PointF (& $X 11.4), (& $X 19.0)),
-      (New-Object System.Drawing.PointF (& $X 6.6), (& $X 14.7)),
-      (New-Object System.Drawing.PointF (& $X 3.2), (& $X 14.7))
-    ))
-  $g.FillPath([System.Drawing.Brushes]::White, $speaker)
-
-  # plus
-  $plus = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(255, 255, 150, 60)), ([single](3.0 * $u))
-  $plus.StartCap = 'Round'; $plus.EndCap = 'Round'
-  $cx = 17.4; $cy = 12.0; $h = 4.2
-  $g.DrawLine($plus, (& $X ($cx - $h)), (& $X $cy), (& $X ($cx + $h)), (& $X $cy))
-  $g.DrawLine($plus, (& $X $cx), (& $X ($cy - $h)), (& $X $cx), (& $X ($cy + $h)))
+  if ($size -eq 16) {
+    $u = $S / 16.0
+    foreach ($b in $bars16) {
+      $bar = New-RoundedRect ($b[0] * $u) ($b[1] * $u) (2 * $u) ((13 - $b[1]) * $u) (0.5 * $u)
+      $g.FillPath((New-Object System.Drawing.SolidBrush $colors[$b[2]]), $bar)
+    }
+  } else {
+    $u = $A / 96.0
+    for ($i = 0; $i -lt $bars96.Count; $i++) {
+      $x = $bars96[$i][0]; $top = $bars96[$i][1]
+      $bar = New-RoundedRect ($pad + $x * $u) ($pad + $top * $u) (10 * $u) ((78 - $top) * $u) (3 * $u)
+      $g.FillPath((New-Object System.Drawing.SolidBrush $colors[$i]), $bar)
+    }
+  }
 
   $out = New-Object System.Drawing.Bitmap $size, $size
   $g2 = [System.Drawing.Graphics]::FromImage($out)

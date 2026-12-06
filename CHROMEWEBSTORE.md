@@ -164,6 +164,7 @@ For an update: bump `version` in `manifest.json`, rebuild, upload in the item's 
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
+| 1.1.3 | 2026-12-06 | New icon: five rising volume bars, green to red, on dark navy, with a sharp 16 px version. Store images updated to match. | Draft |
 | 1.1.2 | 2026-12-06 | New icon: speaker with a "+" on indigo, with the padding the store recommends at 128 px. Store images updated to match. | Draft |
 | 1.1.1 | 2026-12-06 | Audio starts only once the browser allows it, so Chrome no longer logs "The AudioContext was not allowed to start" on the Errors page. Frames without media no longer ask to click the page. | Draft |
 | 1.1.0 | 2026-12-06 | First store release: per-site switch and modes, 20 languages, limiter, indicator, shortcuts. | Draft |
