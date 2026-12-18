@@ -10,3 +10,7 @@ desktop.ini
 .vscode/
 .idea/
 dist/
+
+# Node (there are no dependencies, but npm may create these)
+node_modules/
+npm-debug.log*

@@ -1,0 +1,14 @@
+{
+  "name": "volume-plus",
+  "private": true,
+  "description": "Development scripts for the Volume Plus browser extension. No dependencies: nothing to install.",
+  "engines": {
+    "node": ">=22.2"
+  },
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node --test",
+    "package": "node tests/check.mjs && node tools/package.mjs --no-check",
+    "icons": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/make-icons.ps1"
+  }
+}
