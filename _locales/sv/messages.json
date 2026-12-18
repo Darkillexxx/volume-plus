@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Höjer volymen på en sida upp till 600 % utan att fånga fliken. Helskärm och fönsterbyten fungerar som vanligt."
+    "message": "Höjer volymen på en sida upp till 600 % utan att spela in fliken. Helskärm och fönsterbyten fungerar som vanligt."
   },
   "cmdUp": {
     "message": "Högre"
@@ -12,7 +12,7 @@
     "message": "Lägre"
   },
   "cmdReset": {
-    "message": "Återställ volymen till 100 %"
+    "message": "Återställ volymen till 100 %"
   },
   "siteToggle": {
     "message": "Aktiv på den här webbplatsen"
@@ -45,7 +45,7 @@
     "message": "Förinställda volymer"
   },
   "settings": {
-    "message": "Inställningar"
+    "message": "Inställningar och kortkommandon"
   },
   "mode": {
     "message": "Läge"
@@ -57,13 +57,13 @@
     "message": "Bara på valda webbplatser"
   },
   "remember": {
-    "message": "Kom ihåg volymen"
+    "message": "Kom ihåg för webbplatsen"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (utan distorsion)"
   },
   "osd": {
-    "message": "Volymindikator"
+    "message": "Nivå på skärmen vid kortkommandon"
   },
   "language": {
     "message": "Språk"
@@ -81,15 +81,24 @@
     "message": "Klicka på sidan. Webbläsaren tillåter ljudbehandling först efter en användaråtgärd."
   },
   "warnCors": {
-    "message": "En del av ljudet kommer från en annan server utan CORS-tillstånd, så dess volym kan inte ändras."
+    "message": "En del av ljudet på sidan tillåter inte bearbetning, så dess volym kan inte ändras."
   },
   "warnTaken": {
     "message": "En del av ljudet bearbetas redan av webbplatsen själv, så dess volym kan inte ändras."
   },
   "stStale": {
-    "message": "Fliken öppnades innan tillägget uppdaterades. Läs in den igen för att tillämpa ändringarna."
+    "message": "Fliken öppnades innan tillägget uppdaterades eller startades om. Läs in den igen för att tillämpa ändringarna."
   },
   "reloadPage": {
     "message": "Läs in sidan igen"
+  },
+  "warnCorsAll": {
+    "message": "Spelaren på sidan tillåter inte ljudbearbetning, så dess volym kan inte ändras."
+  },
+  "noMedia": {
+    "message": "Ingen ljud- eller videospelare hittades än. Spelare som dyker upp senare förstärks automatiskt."
+  },
+  "allowSite": {
+    "message": "Tillåt på den här webbplatsen"
   }
 }

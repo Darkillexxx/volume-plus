@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Verstärkt die Lautstärke einer Seite auf bis zu 600 %, ohne den Tab aufzuzeichnen. Vollbild und Fensterwechsel bleiben normal."
+    "message": "Verstärkt die Lautstärke einer Seite auf bis zu 600 % ohne Tab-Aufnahme. Vollbild und Fensterwechsel funktionieren wie gewohnt."
   },
   "cmdUp": {
     "message": "Lauter"
@@ -12,7 +12,7 @@
     "message": "Leiser"
   },
   "cmdReset": {
-    "message": "Lautstärke auf 100 % zurücksetzen"
+    "message": "Lautstärke auf 100 % zurücksetzen"
   },
   "siteToggle": {
     "message": "Auf dieser Website aktiv"
@@ -45,7 +45,7 @@
     "message": "Lautstärke-Voreinstellungen"
   },
   "settings": {
-    "message": "Einstellungen"
+    "message": "Einstellungen und Tastenkürzel"
   },
   "mode": {
     "message": "Modus"
@@ -57,13 +57,13 @@
     "message": "Nur auf ausgewählten Websites"
   },
   "remember": {
-    "message": "Lautstärke merken"
+    "message": "Für diese Website merken"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (ohne Verzerrung)"
   },
   "osd": {
-    "message": "Lautstärkeanzeige"
+    "message": "Lautstärkeanzeige bei Tastenkürzeln"
   },
   "language": {
     "message": "Sprache"
@@ -78,18 +78,27 @@
     "message": "Tastenkürzel ändern"
   },
   "warnGesture": {
-    "message": "Klicke auf die Seite. Der Browser erlaubt die Audiobearbeitung erst nach einer Nutzeraktion."
+    "message": "Klicke auf die Seite. Der Browser erlaubt die Audioverarbeitung erst nach einer Nutzeraktion."
   },
   "warnCors": {
-    "message": "Ein Teil des Tons kommt von einem anderen Server ohne CORS-Freigabe, daher lässt sich seine Lautstärke nicht ändern."
+    "message": "Ein Teil des Tons auf dieser Seite erlaubt keine Verarbeitung, daher lässt sich seine Lautstärke nicht ändern."
   },
   "warnTaken": {
     "message": "Ein Teil des Tons wird bereits von der Website selbst verarbeitet, daher lässt sich seine Lautstärke nicht ändern."
   },
   "stStale": {
-    "message": "Dieser Tab war schon vor dem Update der Erweiterung geöffnet. Lade ihn neu, damit die Änderungen wirken."
+    "message": "Dieser Tab war schon vor dem Update oder Neustart der Erweiterung geöffnet. Lade ihn neu, damit die Änderungen wirken."
   },
   "reloadPage": {
     "message": "Seite neu laden"
+  },
+  "warnCorsAll": {
+    "message": "Der Player dieser Seite erlaubt keine Audioverarbeitung, daher lässt sich seine Lautstärke nicht ändern."
+  },
+  "noMedia": {
+    "message": "Noch kein Audio- oder Videoplayer gefunden. Player, die später erscheinen, werden automatisch verstärkt."
+  },
+  "allowSite": {
+    "message": "Auf dieser Website erlauben"
   }
 }

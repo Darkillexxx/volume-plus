@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Sube el volumen de una página hasta un 600 % sin capturar la pestaña. La pantalla completa y Alt+Tab funcionan con normalidad."
+    "message": "Sube el volumen de una página hasta un 600 % sin capturar la pestaña. La pantalla completa y Alt+Tab funcionan con normalidad."
   },
   "cmdUp": {
     "message": "Subir volumen"
@@ -12,7 +12,7 @@
     "message": "Bajar volumen"
   },
   "cmdReset": {
-    "message": "Restablecer el volumen al 100 %"
+    "message": "Restablecer el volumen al 100 %"
   },
   "siteToggle": {
     "message": "Activo en este sitio"
@@ -45,7 +45,7 @@
     "message": "Volúmenes predefinidos"
   },
   "settings": {
-    "message": "Configuración"
+    "message": "Configuración y atajos"
   },
   "mode": {
     "message": "Modo"
@@ -57,13 +57,13 @@
     "message": "Solo en sitios seleccionados"
   },
   "remember": {
-    "message": "Recordar volumen"
+    "message": "Recordar en este sitio"
   },
   "limiter": {
-    "message": "Limitador"
+    "message": "Limitador (sin distorsión)"
   },
   "osd": {
-    "message": "Indicador de volumen"
+    "message": "Nivel en pantalla con atajos"
   },
   "language": {
     "message": "Idioma"
@@ -81,15 +81,24 @@
     "message": "Haz clic en la página. El navegador solo permite procesar el audio tras una acción del usuario."
   },
   "warnCors": {
-    "message": "Parte del audio proviene de otro servidor sin permiso CORS, por lo que no se puede cambiar su volumen."
+    "message": "Parte del audio de esta página no admite procesamiento, así que no se puede cambiar su volumen."
   },
   "warnTaken": {
     "message": "Parte del audio ya lo procesa el propio sitio, por lo que no se puede cambiar su volumen."
   },
   "stStale": {
-    "message": "Esta pestaña estaba abierta antes de actualizar la extensión. Recárgala para aplicar los cambios."
+    "message": "Esta pestaña estaba abierta antes de actualizar o reiniciar la extensión. Recárgala para aplicar los cambios."
   },
   "reloadPage": {
     "message": "Recargar página"
+  },
+  "warnCorsAll": {
+    "message": "El reproductor de esta página no permite procesar el audio, así que no se puede cambiar su volumen."
+  },
+  "noMedia": {
+    "message": "Aún no se ha encontrado ningún reproductor de audio o vídeo. Los que aparezcan después se amplificarán automáticamente."
+  },
+  "allowSite": {
+    "message": "Permitir en este sitio"
   }
 }

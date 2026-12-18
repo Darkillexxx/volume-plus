@@ -3,19 +3,24 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Boosts page volume up to 600% without capturing the tab. Fullscreen and window switching work as usual."
+    "message": "Boosts page volume up to 600% without capturing the tab. Fullscreen and window switching work as usual.",
+    "description": "Chrome Web Store summary and chrome://extensions description. At most 132 characters. Use a no-break space before % where the language puts a space there."
   },
   "cmdUp": {
-    "message": "Volume up"
+    "message": "Volume up",
+    "description": "Name of a keyboard shortcut command, shown on the browser's shortcuts page and in the popup shortcut list."
   },
   "cmdDown": {
-    "message": "Volume down"
+    "message": "Volume down",
+    "description": "Name of a keyboard shortcut command, shown on the browser's shortcuts page and in the popup shortcut list."
   },
   "cmdReset": {
-    "message": "Reset volume to 100%"
+    "message": "Reset volume to 100%",
+    "description": "Name of a keyboard shortcut command, shown on the browser's shortcuts page."
   },
   "siteToggle": {
-    "message": "Enabled on this site"
+    "message": "Enabled on this site",
+    "description": "Switch label at the top of the popup. Turns the boost on or off for the whole website (host), not one page. Use the word your browser uses for \"site\" (for example \"webhely\", \"witryna\"), not the word for \"page\"."
   },
   "stSystem": {
     "message": "Browser system page. Extensions can't run here."
@@ -30,40 +35,52 @@
     "message": "This page isn't supported."
   },
   "stNoPermission": {
-    "message": "No access to this site. Allow site access in the browser's extension settings."
+    "message": "No access to this site. Allow site access in the browser's extension settings.",
+    "description": "Status under the site switch when the browser does not let the extension run on this website."
   },
   "stUnavailable": {
-    "message": "Couldn't connect to the page. Reload it."
+    "message": "Couldn't connect to the page. Reload it.",
+    "description": "\"Reload\" means reloading the tab (F5), not updating anything."
   },
   "reset": {
-    "message": "Reset"
+    "message": "Reset",
+    "description": "Button next to the volume value that sets it back to 100%. Also the label of the reset row in the shortcut list. Short imperative verb."
   },
   "volume": {
-    "message": "Volume"
+    "message": "Volume",
+    "description": "Screen-reader label of the volume group and slider."
   },
   "presets": {
-    "message": "Volume presets"
+    "message": "Volume presets",
+    "description": "Screen-reader label for the row of 50…600% buttons. Not visible."
   },
   "settings": {
-    "message": "Settings"
+    "message": "Settings and shortcuts",
+    "description": "Title of the collapsible panel at the bottom of the popup. It holds the global settings and the list of keyboard shortcuts, so the title names both. Keep it short."
   },
   "mode": {
-    "message": "Mode"
+    "message": "Mode",
+    "description": "Label of the drop-down that chooses where the extension works: on all sites or only on sites the user turned on."
   },
   "modeAll": {
-    "message": "On all sites"
+    "message": "On all sites",
+    "description": "Option of the mode drop-down. \"Sites\" means websites (hosts), not pages."
   },
   "modeSelected": {
-    "message": "Only on selected sites"
+    "message": "Only on selected sites",
+    "description": "Option of the mode drop-down. \"Sites\" means websites (hosts), not pages."
   },
   "remember": {
-    "message": "Remember volume"
+    "message": "Remember for this site",
+    "description": "Switch label under the volume presets. When on, the current volume is saved for this website (the whole host, not one page) and restored the next time it is opened. Off by default."
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (no distortion)",
+    "description": "Switch label for an audio peak limiter that prevents distortion (clipping) at high volume. The part in brackets explains what it does; keep it short, it sits beside a switch in a 300px popup."
   },
   "osd": {
-    "message": "Volume indicator"
+    "message": "On-screen level for shortcuts",
+    "description": "Switch label. When on, the volume level appears briefly over the page (also in fullscreen) when the user changes the volume with a keyboard shortcut. It does not appear for changes made in the popup. Keep it short, it sits beside a switch in a 300px popup."
   },
   "language": {
     "message": "Language"
@@ -72,24 +89,42 @@
     "message": "Keyboard shortcuts"
   },
   "notAssigned": {
-    "message": "Not assigned"
+    "message": "Not assigned",
+    "description": "Shown in the shortcut list instead of a key combination when none is set. Agrees with \"keyboard shortcut\"."
   },
   "editShortcuts": {
-    "message": "Change shortcuts"
+    "message": "Change shortcuts",
+    "description": "Link that opens the browser's keyboard shortcuts page."
   },
   "warnGesture": {
     "message": "Click the page. The browser allows audio processing only after a user action."
   },
   "warnCors": {
-    "message": "Some audio comes from another server without CORS permission, so its volume can't be changed."
+    "message": "Some of this page's audio doesn't allow processing, so its volume can't be changed.",
+    "description": "Warning in the popup when part of the page's audio comes from a server that does not allow the extension to process it (cross-origin media without permission). Avoid technical terms such as CORS."
   },
   "warnTaken": {
-    "message": "Some audio is already processed by the site itself, so its volume can't be changed."
+    "message": "Some audio is already processed by the site itself, so its volume can't be changed.",
+    "description": "Warning when the website already routes the audio through its own audio processing, so the extension cannot attach to it."
   },
   "stStale": {
-    "message": "This tab was open before the extension was updated. Reload it to apply the changes."
+    "message": "This tab was open before the extension was updated or restarted. Reload it to apply the changes.",
+    "description": "Hint in a tab that was open before the extension was updated, reloaded, or switched off and on again (all called \"restarted\"). The user must reload the tab; if your language has one word for both \"update\" and \"reload\", use another verb for reloading."
   },
   "reloadPage": {
-    "message": "Reload page"
+    "message": "Reload page",
+    "description": "Button that reloads the current tab. Use the browser's word for reload."
+  },
+  "warnCorsAll": {
+    "message": "This page's player doesn't allow audio processing, so its volume can't be changed.",
+    "description": "Warning in the popup when none of the page's audio can be boosted because the player's audio comes from a server that does not allow processing. Variant of warnCors for the case where nothing works. Avoid technical terms such as CORS."
+  },
+  "noMedia": {
+    "message": "No audio or video player found yet. Players that appear later are boosted automatically.",
+    "description": "Muted note under the volume controls when the volume is changed but the page has no audio or video element yet (for example before a player loads). The extension picks up players that appear later on its own."
+  },
+  "allowSite": {
+    "message": "Allow on this site",
+    "description": "Button shown when the user has limited the extension's site access in the browser. Clicking it opens the browser's own prompt to give the extension access to the current website."
   }
 }

@@ -12,10 +12,10 @@
     "message": "Ciszej"
   },
   "cmdReset": {
-    "message": "Przywróć głośność 100%"
+    "message": "Przywróć głośność do 100%"
   },
   "siteToggle": {
-    "message": "Działa na tej stronie"
+    "message": "Działa w tej witrynie"
   },
   "stSystem": {
     "message": "Strona systemowa przeglądarki. Rozszerzenia tu nie działają."
@@ -45,25 +45,25 @@
     "message": "Gotowe poziomy głośności"
   },
   "settings": {
-    "message": "Ustawienia"
+    "message": "Ustawienia i skróty"
   },
   "mode": {
     "message": "Tryb"
   },
   "modeAll": {
-    "message": "Na wszystkich stronach"
+    "message": "We wszystkich witrynach"
   },
   "modeSelected": {
-    "message": "Tylko na wybranych stronach"
+    "message": "Tylko w wybranych witrynach"
   },
   "remember": {
-    "message": "Zapamiętaj głośność"
+    "message": "Zapamiętaj dla tej witryny"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (bez zniekształceń)"
   },
   "osd": {
-    "message": "Wskaźnik głośności"
+    "message": "Poziom na ekranie przy skrótach"
   },
   "language": {
     "message": "Język"
@@ -81,15 +81,24 @@
     "message": "Kliknij stronę. Przeglądarka zezwala na przetwarzanie dźwięku dopiero po działaniu użytkownika."
   },
   "warnCors": {
-    "message": "Część dźwięku pochodzi z innego serwera bez zgody CORS, więc nie można zmienić jej głośności."
+    "message": "Część dźwięku na tej stronie nie pozwala na przetwarzanie, więc nie można zmienić jej głośności."
   },
   "warnTaken": {
-    "message": "Część dźwięku jest już przetwarzana przez samą stronę, więc nie można zmienić jej głośności."
+    "message": "Część dźwięku jest już przetwarzana przez samą witrynę, więc nie można zmienić jej głośności."
   },
   "stStale": {
-    "message": "Ta karta była otwarta przed aktualizacją rozszerzenia. Odśwież ją, aby zastosować zmiany."
+    "message": "Ta karta była otwarta przed aktualizacją lub ponownym uruchomieniem rozszerzenia. Odśwież ją, aby zastosować zmiany."
   },
   "reloadPage": {
     "message": "Odśwież stronę"
+  },
+  "warnCorsAll": {
+    "message": "Odtwarzacz na tej stronie nie pozwala na przetwarzanie dźwięku, więc nie można zmienić jego głośności."
+  },
+  "noMedia": {
+    "message": "Nie znaleziono jeszcze odtwarzacza audio ani wideo. Odtwarzacze, które pojawią się później, zostaną wzmocnione automatycznie."
+  },
+  "allowSite": {
+    "message": "Zezwól w tej witrynie"
   }
 }

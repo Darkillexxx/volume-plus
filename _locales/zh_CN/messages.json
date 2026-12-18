@@ -45,7 +45,7 @@
     "message": "预设音量"
   },
   "settings": {
-    "message": "设置"
+    "message": "设置和快捷键"
   },
   "mode": {
     "message": "模式"
@@ -57,13 +57,13 @@
     "message": "仅在所选网站上"
   },
   "remember": {
-    "message": "记住音量"
+    "message": "为此网站记住音量"
   },
   "limiter": {
-    "message": "限幅器"
+    "message": "限幅器（防止失真）"
   },
   "osd": {
-    "message": "音量指示器"
+    "message": "使用快捷键时在屏幕上显示音量"
   },
   "language": {
     "message": "语言"
@@ -81,15 +81,24 @@
     "message": "请点击页面。浏览器仅在用户操作后才允许处理音频。"
   },
   "warnCors": {
-    "message": "部分音频来自未授予 CORS 权限的其他服务器，因此无法更改其音量。"
+    "message": "此页面的部分音频不允许处理，因此无法更改其音量。"
   },
   "warnTaken": {
     "message": "部分音频已由网站自身处理，因此无法更改其音量。"
   },
   "stStale": {
-    "message": "此标签页在扩展程序更新前已打开。请重新加载以应用更改。"
+    "message": "此标签页在扩展程序更新或重启前已打开。请重新加载以应用更改。"
   },
   "reloadPage": {
     "message": "重新加载页面"
+  },
+  "warnCorsAll": {
+    "message": "此页面的播放器不允许处理音频，因此无法更改其音量。"
+  },
+  "noMedia": {
+    "message": "尚未找到音频或视频播放器。稍后出现的播放器会自动提升音量。"
+  },
+  "allowSite": {
+    "message": "在此网站上允许"
   }
 }

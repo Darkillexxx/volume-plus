@@ -5,9 +5,10 @@
   --muted: light-dark(#5f6368, #9aa0a6);
   --line: light-dark(#dadce0, #3c4043);
   --hover: light-dark(#f1f3f4, #2d2e31);
-  --accent: light-dark(#1a73e8, #8ab4f8);
+  /* light values keep 4.5:1 for small text on white and on --hover */
+  --accent: light-dark(#1967d2, #8ab4f8);
   --on-accent: light-dark(#ffffff, #202124);
-  --hot: light-dark(#c5590b, #fcad70);
+  --hot: light-dark(#b3530a, #fcad70);
   --danger: light-dark(#d93025, #f28b82);
   --warn-bg: light-dark(#fef7e0, #3b3220);
   --warn-fg: light-dark(#6b4500, #fdd663);
@@ -48,6 +49,9 @@ section,
   font-size: 14px;
   font-weight: 600;
 }
+/* a <bdi> takes its direction from its text (a host name is LTR), so its start side would stay
+   on the left; align it with the rest of a right-to-left popup */
+:root[dir="rtl"] .host { text-align: right; }
 
 .row {
   display: flex;
@@ -73,7 +77,9 @@ section,
   height: 18px;
   margin: 0;
   border-radius: 9px;
-  background: var(--line);
+  /* the off track needs 3:1 against the popup and the white knob (WCAG 1.4.11); --line is too faint.
+     One gray passes in both themes: 3.7:1 on white and against the knob, 4.4:1 on the dark popup. */
+  background: #80868b;
   cursor: pointer;
   transition: background .15s;
 }
@@ -94,6 +100,14 @@ section,
 :root[dir="rtl"] .switch:checked::before { translate: -14px; }
 .switch:disabled { opacity: .45; cursor: default; }
 .row:has(.switch:disabled) { cursor: default; color: var(--muted); }
+
+/* the dead-end hints carry their way out: Reload or Allow */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
 
 /* ---------- volume ---------- */
 
@@ -191,6 +205,14 @@ input[type="range"]:disabled::-webkit-slider-thumb { background: var(--muted); }
 }
 .warn p { margin: 0; }
 
+.remember { margin-top: 10px; }
+
+.note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
 /* ---------- settings ---------- */
 
 .settings summary {
@@ -220,7 +242,6 @@ input[type="range"]:disabled::-webkit-slider-thumb { background: var(--muted); }
   font-size: 12px;
 }
 .stale p { margin: 0; }
-.stale .btn { border-color: currentColor; }
 
 /* ---------- language picker ---------- */
 
@@ -318,3 +339,44 @@ kbd {
   cursor: pointer;
 }
 .link:hover { text-decoration: underline; }
+
+/* ---------- Windows Contrast themes ----------
+   Forced colors drop backgrounds, gradients and shadows. The switches and the slider show their state
+   and focus only through those, so here they are drawn with system colors instead. */
+
+@media (forced-colors: active) {
+  :focus-visible,
+  .lang-list li.active { outline-color: Highlight; }
+
+  .switch {
+    forced-color-adjust: none;
+    border: 1px solid CanvasText;
+    background: Canvas;
+  }
+  .switch::before {
+    top: 1px;
+    inset-inline-start: 1px;
+    background: CanvasText;
+    box-shadow: none;
+  }
+  .switch:checked { background: Highlight; border-color: Highlight; }
+  .switch:checked::before { background: HighlightText; }
+  .switch:disabled { opacity: 1; border-color: GrayText; }
+  .switch:disabled::before { background: GrayText; }
+
+  input[type="range"] {
+    forced-color-adjust: none;
+    --c: Highlight;
+    --line: GrayText;
+  }
+  input[type="range"]::-webkit-slider-thumb { background: Highlight; border-color: Canvas; }
+  input[type="range"]:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+  input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: none; }
+  input[type="range"]:disabled::-webkit-slider-thumb { background: GrayText; }
+
+  .presets button[aria-pressed="true"] {
+    padding: 3px 0;
+    border-width: 2px;
+    border-color: Highlight;
+  }
+}

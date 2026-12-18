@@ -45,7 +45,7 @@
     "message": "Volumi predefiniti"
   },
   "settings": {
-    "message": "Impostazioni"
+    "message": "Impostazioni e scorciatoie"
   },
   "mode": {
     "message": "Modalità"
@@ -57,13 +57,13 @@
     "message": "Solo sui siti selezionati"
   },
   "remember": {
-    "message": "Ricorda il volume"
+    "message": "Ricorda per questo sito"
   },
   "limiter": {
-    "message": "Limitatore"
+    "message": "Limitatore (senza distorsione)"
   },
   "osd": {
-    "message": "Indicatore del volume"
+    "message": "Livello a schermo con le scorciatoie"
   },
   "language": {
     "message": "Lingua"
@@ -81,15 +81,24 @@
     "message": "Fai clic sulla pagina. Il browser consente l'elaborazione audio solo dopo un'azione dell'utente."
   },
   "warnCors": {
-    "message": "Parte dell'audio proviene da un altro server senza autorizzazione CORS, quindi il suo volume non può essere modificato."
+    "message": "Parte dell'audio di questa pagina non consente l'elaborazione, quindi il suo volume non può essere modificato."
   },
   "warnTaken": {
     "message": "Parte dell'audio è già elaborata dal sito stesso, quindi il suo volume non può essere modificato."
   },
   "stStale": {
-    "message": "Questa scheda era aperta prima dell'aggiornamento dell'estensione. Ricaricala per applicare le modifiche."
+    "message": "Questa scheda era aperta prima dell'aggiornamento o del riavvio dell'estensione. Ricaricala per applicare le modifiche."
   },
   "reloadPage": {
     "message": "Ricarica pagina"
+  },
+  "warnCorsAll": {
+    "message": "Il lettore di questa pagina non consente l'elaborazione audio, quindi il suo volume non può essere modificato."
+  },
+  "noMedia": {
+    "message": "Nessun lettore audio o video trovato per ora. I lettori che compariranno in seguito verranno amplificati automaticamente."
+  },
+  "allowSite": {
+    "message": "Consenti su questo sito"
   }
 }

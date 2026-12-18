@@ -36,16 +36,16 @@
     "message": "Povezivanje sa stranicom nije uspelo. Ponovo je učitajte."
   },
   "reset": {
-    "message": "Vrati"
+    "message": "Resetuj"
   },
   "volume": {
     "message": "Jačina zvuka"
   },
   "presets": {
-    "message": "Unapred podešene jačine"
+    "message": "Unapred podešene jačine zvuka"
   },
   "settings": {
-    "message": "Podešavanja"
+    "message": "Podešavanja i prečice"
   },
   "mode": {
     "message": "Režim"
@@ -57,13 +57,13 @@
     "message": "Samo na izabranim sajtovima"
   },
   "remember": {
-    "message": "Zapamti jačinu zvuka"
+    "message": "Zapamti za ovaj sajt"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (bez izobličenja)"
   },
   "osd": {
-    "message": "Indikator jačine zvuka"
+    "message": "Nivo na ekranu za prečice"
   },
   "language": {
     "message": "Jezik"
@@ -81,15 +81,24 @@
     "message": "Kliknite na stranicu. Pregledač dozvoljava obradu zvuka tek posle radnje korisnika."
   },
   "warnCors": {
-    "message": "Deo zvuka dolazi sa drugog servera bez CORS dozvole, pa mu se jačina ne može promeniti."
+    "message": "Deo zvuka na ovoj stranici ne dozvoljava obradu, pa mu se jačina ne može promeniti."
   },
   "warnTaken": {
     "message": "Deo zvuka već obrađuje sam sajt, pa mu se jačina ne može promeniti."
   },
   "stStale": {
-    "message": "Ova kartica je otvorena pre ažuriranja dodatka. Ponovo je učitajte da bi se promene primenile."
+    "message": "Ova kartica je otvorena pre ažuriranja ili ponovnog pokretanja dodatka. Ponovo je učitajte da bi se promene primenile."
   },
   "reloadPage": {
     "message": "Ponovo učitaj stranicu"
+  },
+  "warnCorsAll": {
+    "message": "Plejer na ovoj stranici ne dozvoljava obradu zvuka, pa mu se jačina ne može promeniti."
+  },
+  "noMedia": {
+    "message": "Još nije pronađen audio ni video plejer. Plejeri koji se pojave kasnije biće automatski pojačani."
+  },
+  "allowSite": {
+    "message": "Dozvoli na ovom sajtu"
   }
 }

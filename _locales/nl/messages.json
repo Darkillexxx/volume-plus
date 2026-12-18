@@ -42,10 +42,10 @@
     "message": "Volume"
   },
   "presets": {
-    "message": "Vaste volumes"
+    "message": "Vooraf ingestelde volumes"
   },
   "settings": {
-    "message": "Instellingen"
+    "message": "Instellingen en sneltoetsen"
   },
   "mode": {
     "message": "Modus"
@@ -57,13 +57,13 @@
     "message": "Alleen op gekozen sites"
   },
   "remember": {
-    "message": "Volume onthouden"
+    "message": "Onthouden voor deze site"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (geen vervorming)"
   },
   "osd": {
-    "message": "Volume-indicator"
+    "message": "Niveau op scherm bij sneltoetsen"
   },
   "language": {
     "message": "Taal"
@@ -81,15 +81,24 @@
     "message": "Klik op de pagina. De browser staat audioverwerking pas toe na een actie van de gebruiker."
   },
   "warnCors": {
-    "message": "Een deel van het geluid komt van een andere server zonder CORS-toestemming, dus het volume ervan kan niet worden gewijzigd."
+    "message": "Een deel van het geluid op deze pagina staat geen verwerking toe, dus het volume ervan kan niet worden gewijzigd."
   },
   "warnTaken": {
     "message": "Een deel van het geluid wordt al door de site zelf verwerkt, dus het volume ervan kan niet worden gewijzigd."
   },
   "stStale": {
-    "message": "Dit tabblad was al open vóór de update van de extensie. Laad het opnieuw om de wijzigingen toe te passen."
+    "message": "Dit tabblad was al open vóór de update of herstart van de extensie. Laad het opnieuw om de wijzigingen toe te passen."
   },
   "reloadPage": {
     "message": "Pagina opnieuw laden"
+  },
+  "warnCorsAll": {
+    "message": "De speler op deze pagina staat geen audioverwerking toe, dus het volume ervan kan niet worden gewijzigd."
+  },
+  "noMedia": {
+    "message": "Nog geen audio- of videospeler gevonden. Spelers die later verschijnen, worden automatisch versterkt."
+  },
+  "allowSite": {
+    "message": "Toestaan op deze site"
   }
 }

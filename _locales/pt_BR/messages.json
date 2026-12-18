@@ -45,7 +45,7 @@
     "message": "Volumes predefinidos"
   },
   "settings": {
-    "message": "Configurações"
+    "message": "Configurações e atalhos"
   },
   "mode": {
     "message": "Modo"
@@ -57,13 +57,13 @@
     "message": "Somente em sites selecionados"
   },
   "remember": {
-    "message": "Lembrar volume"
+    "message": "Lembrar neste site"
   },
   "limiter": {
-    "message": "Limitador"
+    "message": "Limitador (sem distorção)"
   },
   "osd": {
-    "message": "Indicador de volume"
+    "message": "Nível na tela com atalhos"
   },
   "language": {
     "message": "Idioma"
@@ -81,15 +81,24 @@
     "message": "Clique na página. O navegador só permite processar o áudio após uma ação do usuário."
   },
   "warnCors": {
-    "message": "Parte do áudio vem de outro servidor sem permissão CORS, por isso o volume dela não pode ser alterado."
+    "message": "Parte do áudio desta página não permite processamento, por isso o volume dela não pode ser alterado."
   },
   "warnTaken": {
     "message": "Parte do áudio já é processada pelo próprio site, por isso o volume dela não pode ser alterado."
   },
   "stStale": {
-    "message": "Esta guia estava aberta antes da atualização da extensão. Recarregue-a para aplicar as alterações."
+    "message": "Esta guia estava aberta antes da atualização ou reinicialização da extensão. Recarregue-a para aplicar as alterações."
   },
   "reloadPage": {
     "message": "Recarregar página"
+  },
+  "warnCorsAll": {
+    "message": "O player desta página não permite processar o áudio, por isso o volume dele não pode ser alterado."
+  },
+  "noMedia": {
+    "message": "Nenhum player de áudio ou vídeo encontrado ainda. Players que aparecerem depois serão amplificados automaticamente."
+  },
+  "allowSite": {
+    "message": "Permitir neste site"
   }
 }

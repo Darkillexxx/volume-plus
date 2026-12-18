@@ -45,7 +45,7 @@
     "message": "Hazır ses düzeyleri"
   },
   "settings": {
-    "message": "Ayarlar"
+    "message": "Ayarlar ve kısayollar"
   },
   "mode": {
     "message": "Mod"
@@ -57,13 +57,13 @@
     "message": "Yalnızca seçili sitelerde"
   },
   "remember": {
-    "message": "Ses düzeyini hatırla"
+    "message": "Bu site için hatırla"
   },
   "limiter": {
-    "message": "Sınırlayıcı"
+    "message": "Sınırlayıcı (bozulmasız)"
   },
   "osd": {
-    "message": "Ses düzeyi göstergesi"
+    "message": "Kısayollarda ekran göstergesi"
   },
   "language": {
     "message": "Dil"
@@ -81,15 +81,24 @@
     "message": "Sayfaya tıklayın. Tarayıcı ses işlemeye yalnızca bir kullanıcı eyleminden sonra izin verir."
   },
   "warnCors": {
-    "message": "Sesin bir kısmı CORS izni olmayan başka bir sunucudan geliyor, bu yüzden düzeyi değiştirilemez."
+    "message": "Bu sayfadaki sesin bir kısmı işlenmeye izin vermiyor, bu yüzden düzeyi değiştirilemez."
   },
   "warnTaken": {
     "message": "Sesin bir kısmı zaten sitenin kendisi tarafından işleniyor, bu yüzden düzeyi değiştirilemez."
   },
   "stStale": {
-    "message": "Bu sekme uzantı güncellenmeden önce açılmıştı. Değişikliklerin uygulanması için sayfayı yeniden yükleyin."
+    "message": "Bu sekme uzantı güncellenmeden veya yeniden başlatılmadan önce açılmıştı. Değişikliklerin uygulanması için sayfayı yeniden yükleyin."
   },
   "reloadPage": {
     "message": "Sayfayı yeniden yükle"
+  },
+  "warnCorsAll": {
+    "message": "Bu sayfanın oynatıcısı ses işlemeye izin vermiyor, bu yüzden ses düzeyi değiştirilemez."
+  },
+  "noMedia": {
+    "message": "Henüz ses veya video oynatıcı bulunamadı. Sonradan görünen oynatıcılar otomatik olarak güçlendirilir."
+  },
+  "allowSite": {
+    "message": "Bu sitede izin ver"
   }
 }

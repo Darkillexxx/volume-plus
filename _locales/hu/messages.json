@@ -15,7 +15,7 @@
     "message": "Hangerő visszaállítása 100%-ra"
   },
   "siteToggle": {
-    "message": "Aktív ezen az oldalon"
+    "message": "Aktív ezen a webhelyen"
   },
   "stSystem": {
     "message": "A böngésző rendszeroldala. Itt a bővítmények nem működnek."
@@ -30,7 +30,7 @@
     "message": "Ez az oldal nem támogatott."
   },
   "stNoPermission": {
-    "message": "Nincs hozzáférés az oldalhoz. Engedélyezze a hozzáférést a böngésző bővítménybeállításaiban."
+    "message": "Nincs hozzáférés ehhez a webhelyhez. Engedélyezze a hozzáférést a böngésző bővítménybeállításaiban."
   },
   "stUnavailable": {
     "message": "Nem sikerült csatlakozni az oldalhoz. Töltse be újra."
@@ -45,25 +45,25 @@
     "message": "Előre beállított hangerők"
   },
   "settings": {
-    "message": "Beállítások"
+    "message": "Beállítások és billentyűparancsok"
   },
   "mode": {
     "message": "Mód"
   },
   "modeAll": {
-    "message": "Minden oldalon"
+    "message": "Minden webhelyen"
   },
   "modeSelected": {
-    "message": "Csak a kiválasztott oldalakon"
+    "message": "Csak a kiválasztott webhelyeken"
   },
   "remember": {
-    "message": "Hangerő megjegyzése"
+    "message": "Hangerő mentése a webhelyhez"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (torzítás nélkül)"
   },
   "osd": {
-    "message": "Hangerőjelző"
+    "message": "Hangerőjelző billentyűparancsoknál"
   },
   "language": {
     "message": "Nyelv"
@@ -81,15 +81,24 @@
     "message": "Kattintson az oldalra. A böngésző csak felhasználói művelet után engedi a hangfeldolgozást."
   },
   "warnCors": {
-    "message": "A hang egy része másik szerverről érkezik CORS-engedély nélkül, ezért a hangereje nem módosítható."
+    "message": "Az oldal hangjának egy része nem engedi a feldolgozást, ezért a hangereje nem módosítható."
   },
   "warnTaken": {
-    "message": "A hang egy részét már maga az oldal dolgozza fel, ezért a hangereje nem módosítható."
+    "message": "A hang egy részét már maga a webhely dolgozza fel, ezért a hangereje nem módosítható."
   },
   "stStale": {
-    "message": "Ez a lap a bővítmény frissítése előtt nyílt meg. Töltse be újra a változások érvényesítéséhez."
+    "message": "Ez a lap a bővítmény frissítése vagy újraindítása előtt nyílt meg. Töltse be újra a változások érvényesítéséhez."
   },
   "reloadPage": {
     "message": "Oldal újratöltése"
+  },
+  "warnCorsAll": {
+    "message": "Az oldal lejátszója nem engedi a hangfeldolgozást, ezért a hangereje nem módosítható."
+  },
+  "noMedia": {
+    "message": "Még nem található hang- vagy videolejátszó. A később megjelenő lejátszók hangja automatikusan felerősödik."
+  },
+  "allowSite": {
+    "message": "Engedélyezés ezen a webhelyen"
   }
 }

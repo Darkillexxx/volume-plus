@@ -16,7 +16,11 @@
     <p id="status" class="status" role="status" hidden></p>
     <div id="stale" class="stale" hidden>
       <p data-i18n="stStale"></p>
-      <button id="reload" class="btn" type="button" data-i18n="reloadPage"></button>
+    </div>
+    <!-- Ways out of a dead end: reload a stale or unreachable tab, or grant withheld site access. -->
+    <div id="actions" class="actions" hidden>
+      <button id="reload" class="btn" type="button" data-i18n="reloadPage" hidden></button>
+      <button id="allow" class="btn" type="button" data-i18n="allowSite" hidden></button>
     </div>
   </section>
 
@@ -35,7 +39,13 @@
       <button type="button" data-v="400"></button>
       <button type="button" data-v="600"></button>
     </div>
+    <!-- Per-site setting, so it sits next to the volume of this site rather than among the global settings. -->
+    <label class="row remember">
+      <span data-i18n="remember"></span>
+      <input id="remember" class="switch" type="checkbox" role="switch">
+    </label>
     <div id="warn" class="warn" role="status" hidden></div>
+    <p id="note" class="note" role="status" hidden></p>
   </section>
 
   <details id="settings" class="settings">
@@ -47,10 +57,6 @@
           <option value="all" data-i18n="modeAll"></option>
           <option value="selected" data-i18n="modeSelected"></option>
         </select>
-      </label>
-      <label class="row">
-        <span data-i18n="remember"></span>
-        <input id="remember" class="switch" type="checkbox" role="switch">
       </label>
       <label class="row">
         <span data-i18n="limiter"></span>

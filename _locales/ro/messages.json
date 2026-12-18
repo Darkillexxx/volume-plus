@@ -45,7 +45,7 @@
     "message": "Volume presetate"
   },
   "settings": {
-    "message": "Setări"
+    "message": "Setări și comenzi rapide"
   },
   "mode": {
     "message": "Mod"
@@ -57,13 +57,13 @@
     "message": "Doar pe site-urile selectate"
   },
   "remember": {
-    "message": "Reține volumul"
+    "message": "Reține pentru acest site"
   },
   "limiter": {
-    "message": "Limitator"
+    "message": "Limitator (fără distorsiuni)"
   },
   "osd": {
-    "message": "Indicator de volum"
+    "message": "Nivel pe ecran la comenzi rapide"
   },
   "language": {
     "message": "Limbă"
@@ -81,15 +81,24 @@
     "message": "Dă clic pe pagină. Browserul permite procesarea sunetului doar după o acțiune a utilizatorului."
   },
   "warnCors": {
-    "message": "O parte din sunet vine de pe alt server fără permisiune CORS, așa că volumul ei nu poate fi modificat."
+    "message": "O parte din sunetul acestei pagini nu permite procesarea, așa că volumul ei nu poate fi modificat."
   },
   "warnTaken": {
     "message": "O parte din sunet este deja procesată de site, așa că volumul ei nu poate fi modificat."
   },
   "stStale": {
-    "message": "Această filă era deschisă înainte de actualizarea extensiei. Reîncarc-o pentru a aplica modificările."
+    "message": "Această filă era deschisă înainte de actualizarea sau repornirea extensiei. Reîncarc-o pentru a aplica modificările."
   },
   "reloadPage": {
     "message": "Reîncarcă pagina"
+  },
+  "warnCorsAll": {
+    "message": "Playerul acestei pagini nu permite procesarea sunetului, așa că volumul lui nu poate fi modificat."
+  },
+  "noMedia": {
+    "message": "Nu s-a găsit încă niciun player audio sau video. Playerele care apar mai târziu sunt amplificate automat."
+  },
+  "allowSite": {
+    "message": "Permite pe acest site"
   }
 }

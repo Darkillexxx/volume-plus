@@ -3,7 +3,7 @@
     "message": "Volume Plus"
   },
   "extDescription": {
-    "message": "Zesílí hlasitost stránky až na 600 % bez zachytávání karty. Celá obrazovka a přepínání oken fungují jako obvykle."
+    "message": "Zesílí hlasitost stránky až na 600 % bez zachytávání karty. Celá obrazovka a přepínání oken fungují jako obvykle."
   },
   "cmdUp": {
     "message": "Hlasitěji"
@@ -12,7 +12,7 @@
     "message": "Tišeji"
   },
   "cmdReset": {
-    "message": "Obnovit hlasitost na 100 %"
+    "message": "Obnovit hlasitost na 100 %"
   },
   "siteToggle": {
     "message": "Funguje na tomto webu"
@@ -30,7 +30,7 @@
     "message": "Tato stránka není podporována."
   },
   "stNoPermission": {
-    "message": "Žádný přístup k webu. Povolte přístup v nastavení rozšíření v prohlížeči."
+    "message": "K tomuto webu nemáte přístup. Povolte přístup v nastavení rozšíření v prohlížeči."
   },
   "stUnavailable": {
     "message": "Ke stránce se nepodařilo připojit. Načtěte ji znovu."
@@ -45,7 +45,7 @@
     "message": "Předvolby hlasitosti"
   },
   "settings": {
-    "message": "Nastavení"
+    "message": "Nastavení a zkratky"
   },
   "mode": {
     "message": "Režim"
@@ -57,13 +57,13 @@
     "message": "Jen na vybraných webech"
   },
   "remember": {
-    "message": "Pamatovat hlasitost"
+    "message": "Pamatovat pro tento web"
   },
   "limiter": {
-    "message": "Limiter"
+    "message": "Limiter (bez zkreslení)"
   },
   "osd": {
-    "message": "Ukazatel hlasitosti"
+    "message": "Zobrazovat hlasitost při zkratkách"
   },
   "language": {
     "message": "Jazyk"
@@ -81,15 +81,24 @@
     "message": "Klikněte na stránku. Prohlížeč povolí zpracování zvuku až po akci uživatele."
   },
   "warnCors": {
-    "message": "Část zvuku se načítá z jiného serveru bez povolení CORS, proto nelze změnit její hlasitost."
+    "message": "Část zvuku na této stránce nepovoluje zpracování, proto nelze změnit její hlasitost."
   },
   "warnTaken": {
     "message": "Část zvuku už zpracovává samotný web, proto nelze změnit její hlasitost."
   },
   "stStale": {
-    "message": "Tato karta byla otevřena před aktualizací rozšíření. Načtěte ji znovu, aby se změny projevily."
+    "message": "Tato karta byla otevřena před aktualizací nebo restartem rozšíření. Načtěte ji znovu, aby se změny projevily."
   },
   "reloadPage": {
     "message": "Načíst stránku znovu"
+  },
+  "warnCorsAll": {
+    "message": "Přehrávač na této stránce nepovoluje zpracování zvuku, proto nelze změnit jeho hlasitost."
+  },
+  "noMedia": {
+    "message": "Zatím nebyl nalezen žádný audio ani video přehrávač. Přehrávače, které se objeví později, se zesílí automaticky."
+  },
+  "allowSite": {
+    "message": "Povolit na tomto webu"
   }
 }
