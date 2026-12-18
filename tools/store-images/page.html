@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Volume Plus store image</title>
+  <!-- One store image per load: page.html?shot=screenshot-1. render.mjs sets the viewport to its size. -->
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      overflow: hidden;
+      background: #12122a;
+      color: #fff;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    #canvas {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 60% 75% at 8% 100%, rgba(128, 48, 214, .95), transparent 70%),
+        radial-gradient(ellipse 55% 70% at 82% 28%, rgba(52, 76, 222, .9), transparent 70%),
+        linear-gradient(120deg, #101020 0%, #24185a 45%, #22308f 100%);
+    }
+    /* Faint language names behind everything: the popup speaks more than one language. */
+    #words {
+      position: absolute;
+      inset: 0;
+      font-weight: 700;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    #words span {
+      position: absolute;
+      line-height: 1;
+      color: #fff;
+    }
+    #content {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .text { flex: none; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 600;
+    }
+    .brand .icon {
+      display: block;
+      flex: none;
+      overflow: hidden;
+    }
+    .brand img { display: block; }
+    h1 {
+      margin: 0;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0;
+      color: rgba(255, 255, 255, .82);
+      line-height: 1.5;
+    }
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: rgba(255, 255, 255, .86);
+    }
+    li {
+      position: relative;
+      padding-inline-start: 22px;
+    }
+    li::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      top: .62em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #8ab4f8;
+    }
+    .popups {
+      display: flex;
+      align-items: flex-start;
+      flex: none;
+    }
+    .frame {
+      flex: none;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 14px;
+      background: #202124;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .45), 0 4px 14px rgba(0, 0, 0, .3);
+    }
+    .frame iframe {
+      display: block;
+      width: 300px;
+      border: 0;
+      transform-origin: 0 0;
+      color-scheme: dark;
+    }
+  </style>
+  <script src="page.js" defer></script>
+</head>
+<body>
+  <div id="canvas">
+    <div id="words"></div>
+    <div id="content"></div>
+  </div>
+</body>
+</html>
