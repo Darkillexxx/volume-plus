@@ -4,6 +4,13 @@ All notable changes to Volume Plus. The format follows [Keep a Changelog](https:
 and versions are the `version` in `manifest.json`. Which version is live in the Chrome Web Store, and
 which were never uploaded, is tracked in [CHROMEWEBSTORE.md](CHROMEWEBSTORE.md#version-history).
 
+## [1.2.1] - 2026-12-19
+
+### Changed
+
+- The extension is listed as **Volume Plus - Volume Booster**, so people searching the store for a
+  volume booster can find it. The short name stays "Volume Plus" where space is tight. No code changes.
+
 ## [1.2.0] - 2026-12-18
 
 ### Added
@@ -118,7 +125,8 @@ The first version, prepared for the store but not uploaded.
 - Popup in 20 languages, English by default, with right-to-left Arabic and Hebrew.
 - Store listing, privacy policy, store images and `tools/package.mjs` to build the upload zip.
 
-[1.2.0]: https://github.com/Darkillexxx/volume-plus/compare/4c875fc...main
+[1.2.1]: https://github.com/Darkillexxx/volume-plus/compare/v1.2.0...main
+[1.2.0]: https://github.com/Darkillexxx/volume-plus/compare/v1.1.3...v1.2.0
 [1.1.3]: https://github.com/Darkillexxx/volume-plus/commits/4c875fc
 [1.1.2]: https://github.com/Darkillexxx/volume-plus/commits/4b48c59
 [1.1.1]: https://github.com/Darkillexxx/volume-plus/commits/908ffee

@@ -9,9 +9,10 @@ https://chromewebstore.google.com/detail/gelehmjlkhjpfmmnnkahliiiaacaldoc
 
 ## Store Listing
 
-**Extension Name**
+**Extension Name** (comes from `extName` in `_locales`; the same in every language. `short_name` in
+`manifest.json` keeps "Volume Plus" where space is tight)
 
-Volume Plus
+Volume Plus - Volume Booster
 
 **Short Description** (comes from `extDescription` in `_locales`, 103 characters in English)
 
@@ -207,7 +208,8 @@ Details of each version are in [CHANGELOG.md](CHANGELOG.md).
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.2.0 | 2026-12-18 | Popup and engine fixes: works with "On click" site access, Allow button, no-player and blocked-audio hints, opt-in Remember for this site under the presets, limiter without make-up gain, shadow DOM players, accessibility and translation fixes. | Ready to upload |
+| 1.2.1 | 2026-12-19 | Store name is "Volume Plus - Volume Booster", so searches for "volume booster" find it. No code changes. | Ready to upload |
+| 1.2.0 | 2026-12-18 | Popup and engine fixes: works with "On click" site access, Allow button, no-player and blocked-audio hints, opt-in Remember for this site under the presets, limiter without make-up gain, shadow DOM players, accessibility and translation fixes. | Submitted |
 | 1.1.3 | 2026-12-06 | New icon: five rising volume bars, green to red, on dark navy, with a sharp 16 px version. Store images updated to match. | Submitted |
 | 1.1.2 | 2026-12-06 | New icon: speaker with a "+" on indigo, with the padding the store recommends at 128 px. | Never uploaded (superseded by 1.1.3) |
 | 1.1.1 | 2026-12-06 | Audio starts only once the browser allows it, so Chrome no longer logs "The AudioContext was not allowed to start" on the Errors page. Frames without media no longer ask to click the page. | Never uploaded (superseded by 1.1.3) |

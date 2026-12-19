@@ -295,7 +295,7 @@ async function findWorker() {
         const { sessionId } = await call('Target.attachToTarget', { targetId: t.targetId, flatten: true });
         const r = await send('Runtime.evaluate', { expression: 'chrome.runtime.getManifest().name', returnByValue: true }, sessionId);
         const name = r.result?.result?.value;
-        if (name === 'Volume Plus' || name === '__MSG_extName__' || extId) {
+        if (String(name).startsWith('Volume Plus') || name === '__MSG_extName__' || extId) {
           extId = id;
           logs.set(sessionId, []);
           await call('Runtime.enable', {}, sessionId);
