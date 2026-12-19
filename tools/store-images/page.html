@@ -22,11 +22,13 @@
         radial-gradient(ellipse 55% 70% at 82% 28%, rgba(52, 76, 222, .9), transparent 70%),
         linear-gradient(120deg, #101020 0%, #24185a 45%, #22308f 100%);
     }
-    /* Faint language names behind everything: the popup speaks more than one language. */
+    /* Faint names of all 20 interface languages behind everything, quieter behind the caption. */
     #words {
       position: absolute;
       inset: 0;
-      font-weight: 700;
+      font-weight: 600;
+      -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .14) 0%, rgba(0, 0, 0, .14) 44%, #000 70%);
+      mask-image: linear-gradient(90deg, rgba(0, 0, 0, .14) 0%, rgba(0, 0, 0, .14) 44%, #000 70%);
       white-space: nowrap;
       pointer-events: none;
     }

@@ -1,7 +1,8 @@
 // Lays out one store image: page.html?shot=<name>. render.mjs loads it once per image.
 // The popups are the real popup.html in iframes, with the fake chrome API from popup-stub.js,
 // so the images always show the popup as it currently looks. Captions are in English; the third
-// screenshot shows the English and German popups side by side.
+// screenshot shows the English and German popups side by side. The background shows the names of all
+// 20 interface languages, faded behind the caption.
 //
 // Every caption must stay true: the listing's limitations apply to the images too
 // (for example, not every player can be boosted, so no caption says "any").
@@ -89,22 +90,45 @@ function random(seed) {
   };
 }
 
+// All 20 interface languages, each in its own script, as the popup's language list names them.
+const LANGUAGE_NAMES = [
+  'English', 'العربية', 'Čeština', 'Deutsch', 'Español', 'Français', 'עברית', 'Magyar', 'Italiano', '한국어',
+  'Nederlands', 'Polski', 'Português', 'Română', 'Русский', 'Srpski', 'Svenska', 'Türkçe', 'Українська', '中文',
+];
+
+// Language names scattered loosely behind the content: every language appears, none twice in a row,
+// a few sizes and opacities for depth, and enough space between them that they read as texture.
 function drawWords(box, width, height, scale = 1) {
-  const rnd = random(20261206);
-  const sizes = [22, 26, 30, 38, 48, 60];
+  const rnd = random(20261219);
+  const order = [];
+  const deal = () => {
+    const deck = [...LANGUAGE_NAMES];
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+    if (order.length && deck[0] === order[order.length - 1]) deck.push(deck.shift());
+    order.push(...deck);
+  };
+  const sizes = [20, 24, 30, 40, 54];
   let i = 0;
-  for (let y = -24 * scale; y < height; y += 58 * scale) {
-    let x = -rnd() * 160 * scale;
+  let row = 0;
+  for (let y = 14 * scale; y < height; y += 74 * scale, row++) {
+    let x = (row % 2 ? -70 : -10) * scale - rnd() * 60 * scale;
     while (x < width) {
-      const span = document.createElement('span');
-      span.textContent = i++ % 2 ? 'Deutsch' : 'English';
+      if (i >= order.length) deal();
+      const word = order[i++];
       const size = sizes[Math.floor(rnd() * sizes.length)] * scale;
+      const span = document.createElement('span');
+      span.textContent = word;
+      if (/[\u0590-\u06ff]/.test(word)) span.dir = 'rtl';
       span.style.fontSize = size + 'px';
-      span.style.opacity = (0.035 + rnd() * 0.035).toFixed(3);
+      // Bigger words are fainter, so no single word stands out.
+      span.style.opacity = (0.10 - (size / scale - 20) * 0.0013 + rnd() * 0.02).toFixed(3);
       span.style.left = x + 'px';
-      span.style.top = y + (rnd() - 0.5) * 16 * scale + 'px';
+      span.style.top = y + (rnd() - 0.5) * 22 * scale + 'px';
       box.append(span);
-      x += span.offsetWidth + (24 + rnd() * 30) * scale;
+      x += span.offsetWidth + (56 + rnd() * 70) * scale;
     }
   }
 }

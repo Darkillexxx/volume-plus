@@ -91,7 +91,7 @@ Windows only; its outputs are committed.
    shortcuts, with **Remember for this site** switched on under the presets.
 3. The popup in English and German side by side: 20 interface languages.
 
-All captions are in English. The background carries faint "English" and "Deutsch" text.
+All captions are in English. The background carries the faint names of all 20 interface languages, each in its own script.
 
 Screenshots use the real popup with a neutral example site, so no third-party brand appears in them.
 
